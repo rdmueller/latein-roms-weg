@@ -1,0 +1,61 @@
+# Ereignisse und Zeitabschnitte der Zeitleiste. Jedes Faktum einmal.
+# jahr/bis: negativ = v. Chr., positiv = n. Chr.; bei einem Ereignis ist bis = jahr.
+# art: ereignis oder abschnitt. kapitel: Kapitel der App. stand: ab welchem Bild des Kapitels es erscheint
+# (1 = Seite koenige, 2 = vertreibung, 3 = volkstribunen). sage: true = nach der Sage oder unsicher überliefert.
+# Die Bilder erzeugt: node scripts/zeitleiste.ts
+- id: gruendung
+  jahr: -753
+  bis: -753
+  titel: Gründung Roms
+  art: ereignis
+  kapitel: 1
+  stand: 1
+  sage: true
+- id: koenigszeit
+  jahr: -753
+  bis: -509
+  titel: Königszeit
+  art: abschnitt
+  kapitel: 1
+  stand: 1
+  sage: true
+- id: vertreibung
+  jahr: -509
+  bis: -509
+  titel: Der letzte König wird vertrieben
+  art: ereignis
+  kapitel: 1
+  stand: 2
+  sage: true
+- id: republik
+  jahr: -509
+  bis: -27
+  titel: Republik
+  art: abschnitt
+  kapitel: 1
+  stand: 2
+  sage: false
+- id: auszug
+  jahr: -494
+  bis: -494
+  titel: Auszug der Plebejer
+  art: ereignis
+  kapitel: 1
+  stand: 3
+  sage: true
+- id: staendekaempfe
+  jahr: -494
+  bis: -287
+  titel: Ständekämpfe
+  art: abschnitt
+  kapitel: 1
+  stand: 3
+  sage: false
+- id: lex-hortensia
+  jahr: -287
+  bis: -287
+  titel: Ende der Ständekämpfe
+  art: ereignis
+  kapitel: 1
+  stand: 3
+  sage: false

@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Senat, Konsuln und Volk
+description: "Wer in der Republik bestimmte: zwei Konsuln für ein Jahr, der Senat als Rat und die Volksversammlung. Und was SPQR bedeutet."
+competencies: [senat-und-magistrate]
+blocks:
+  - type: section
+    id: einstieg
+    title: Nie wieder einer allein
+    blocks:
+      - type: text
+        text: |
+          Die Römer hatten geschworen: kein König mehr. Aber wer sollte Rom nun führen?
+
+          **Auf dieser Seite lernst du**, welche Aufgaben die Konsuln, der Senat und die Volksversammlung hatten.
+      - type: single-choice
+        id: senat-einstieg
+        text: Eure Klasse wählt eine Klassensprecherin. Wie verhindert ihr am besten, dass sie zu mächtig wird?
+        options:
+          - text: Ihr wählt zwei, die nur ein Jahr bleiben.
+            correct: true
+            info: Zu zweit müssen sie sich einigen, und nach einem Jahr kommen andere dran.
+          - text: Sie bleibt bis zum Ende der Schulzeit.
+            correct: false
+            info: Wer sehr lange bleibt, sammelt immer mehr Macht.
+          - text: Sie darf allein über alles entscheiden.
+            correct: false
+            info: Dann wäre sie so mächtig wie ein König.
+        explanation: Genau so dachten die Römer. Ihre zwei Konsuln blieben nur ein Jahr im Amt.
+
+  - type: section
+    id: erklaerung
+    title: Wer was bestimmte
+    blocks:
+      - type: text
+        text: |
+          Statt eines Königs führten nun zwei *Konsuln* Rom, die höchsten gewählten Beamten. Vor ihnen her trugen
+          Diener *Rutenbündel*, Bündel aus Ruten mit einem Beil, als Zeichen ihrer Macht.
+      - type: table
+        caption: "Steckbrief: Publius Valerius Publicola"
+        rowHeaders: true
+        rows:
+          - [Name, Publius Valerius Publicola]
+          - [Wer?, "einer der ersten Konsuln, Kollege von Brutus"]
+          - [Lebte, um 509 v. Chr. (überliefert)]
+          - [Bekannt für, ließ die Rutenbündel vor dem Volk senken]
+          - [Sage oder Geschichte?, eher Sage]
+      - type: text
+        text: |
+          Zwei Regeln sollten verhindern, dass wieder einer allein herrscht:
+
+          - **Ein Jahr:** Nach einem Jahr wurden neue Konsuln gewählt.
+          - **Zu zweit:** Jeder Konsul konnte den anderen bremsen.
+
+          Die Konsuln führten das Heer und leiteten den Senat.
+      - type: figure
+        image: images/verfassung-1.svg
+        alt: "Schaubild. Oben ein roter Kasten: 2 Konsuln, je 1 Jahr. Links ein lila Kasten: Senat, Rat der Erfahrenen, ein Pfeil berät führt zu den Konsuln. Unten ein blauer Kasten: Volksversammlung, männliche Bürger, ein Pfeil wählt führt zu den Konsuln. Darunter: stimmt über Gesetze und Krieg ab."
+        caption: Das Verfassungsschaubild, Teil 1. Jeder Kasten ist eine Gruppe oder ein Amt. Ein Pfeil zeigt, was die eine Gruppe für die andere tut.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Der *Senat* war ein Rat aus erfahrenen Männern, später meist früheren Beamten. Sie blieben ihr Leben lang
+          Senatoren. Der Senat beriet die Konsuln. Gesetze beschloss er nicht, aber sein Rat hatte großes Gewicht. Ein Parlament wie
+          der Bundestag war er also nicht.
+
+          In der *Volksversammlung* stimmten die römischen Bürger ab. Sie wählten die Konsuln und entschieden über
+          Gesetze und Krieg. Frauen, Sklaven und Fremde durften nicht mitstimmen. Abgestimmt wurde in Gruppen, und die
+          Stimmen der Reichen zählten mehr.
+
+          Nach Livius ließ Valerius Publicola die Rutenbündel vor dem versammelten Volk senken. So zeigte er: Das Volk
+          steht über dem Konsul.
+      - type: text
+        text: |
+          Viele römische Inschriften nennen beide zusammen: *SPQR*, das heißt *Senātus Populusque Rōmānus*, „Senat und
+          Volk von Rom“. Die Buchstaben stehen heute sogar auf Kanaldeckeln in Rom.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Zwei Konsuln für ein Jahr: So konnte keiner allein herrschen. Die Republik war keine Demokratie wie
+              heute: Nur männliche Bürger stimmten ab, und die Stimmen der Reichen zählten mehr.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          c sprichst du immer wie k: *cōnsul* klingt wie „Konsul“. Das *-que* hängt man hinten an ein Wort, es heißt
+          „und“: *populusque* = „und das Volk“.
+      - type: vocabulary
+        caption: Senat, Konsuln und Volk
+        languages: { source: de, target: la }
+        entries:
+          - { target: cōnsul, source: Konsul (höchster Beamter), gender: m, forms: [cōnsulis] }
+          - { target: collēga, source: Amtskollege, gender: m }
+          - { target: senātus, source: Senat (Rat der Erfahrenen), gender: m }
+          - { target: senātor, source: Senator, gender: m }
+          - { target: populus, source: Volk, gender: m }
+          - { target: "-que", source: und (hinten angehängt) }
+          - { target: fascēs, source: Rutenbündel, gender: m, note: Mehrzahl }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: senat-woerter
+        text: Welches deutsche Wort passt zum lateinischen?
+        pairs:
+          - { left: senātus, right: Rat der Erfahrenen }
+          - { left: populus, right: Volk }
+          - { left: fascēs, right: Rutenbündel }
+          - { left: collēga, right: Amtskollege }
+          - { left: cōnsul, right: höchster Beamter }
+        explanation: "senātus = Rat der Erfahrenen, populus = Volk, fascēs = Rutenbündel, collēga = Amtskollege, cōnsul = höchster Beamter."
+      - type: true-false
+        id: senat-lebenslang
+        text: Ein Senator blieb wie ein Konsul nur ein Jahr im Amt.
+        answer: false
+        hint: Lies noch einmal, wie lange Senatoren Senatoren blieben.
+        explanation: Senatoren blieben ihr Leben lang im Senat. Nur die Konsuln wechselten jedes Jahr.
+      - type: single-choice
+        id: senat-kollege
+        text: Ein Konsul will etwas durchsetzen. Sein Kollege sagt Nein. Was gilt?
+        options:
+          - text: Der ältere Konsul entscheidet allein.
+            correct: false
+            info: Auf das Alter kam es nicht an. Beide hatten die gleiche Macht.
+          - text: Der Senat setzt beide Konsuln ab.
+            correct: false
+            info: Der Senat beriet die Konsuln. Absetzen konnte er sie nicht.
+          - text: Der Kollege kann ihn bremsen.
+            correct: true
+            info: Jeder Konsul konnte den anderen bremsen. So herrschte keiner allein.
+        explanation: Zu zweit mussten sich die Konsuln einigen. Das sollte verhindern, dass einer wie ein König herrscht.
+      - type: multiple-choice
+        id: senat-abstimmen
+        text: Wer durfte in der Volksversammlung abstimmen? Wähle alle passenden.
+        options:
+          - text: Ein römischer Bürger aus einer Patrizierfamilie
+            correct: true
+            info: Patrizier waren römische Bürger und stimmten mit ab.
+          - text: Ein Fremder, der in Rom wohnte
+            correct: false
+            info: Wer kein römischer Bürger war, durfte nicht abstimmen.
+          - text: Ein Sklave
+            correct: false
+            info: Sklaven waren keine Bürger und stimmten nicht ab.
+          - text: Ein römischer Bürger aus einer Plebejerfamilie
+            correct: true
+            info: Plebejer waren Bürger, keine Sklaven. Sie stimmten mit ab.
+        explanation: Abstimmen durften nur männliche römische Bürger, Patrizier wie Plebejer.
+      - type: language-task
+        id: senat-schreiben
+        languages: { source: de, target: la }
+        mode: write
+        task: "Schreibe das lateinische Wort. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - source: Konsul
+            target: cōnsul
+            mistakes:
+              - answer: konsul
+                message: Das ist die deutsche Schreibung. Lateinisch schreibt man c statt k.
+          - source: Volk
+            target: populus
+            mistakes:
+              - answer: popolus
+                message: Fast. In der Mitte steht ein u, also populus.
+          - source: Senat
+            target: senātus
+            mistakes:
+              - answer: senat
+                message: Das ist das deutsche Wort. Lateinisch endet es auf -us.
+        explanation: "Konsul = cōnsul, Volk = populus, Senat = senātus."
+      - type: single-choice
+        id: senat-spqr
+        text: Auf einem römischen Stein steht SPQR. Wer ist damit gemeint?
+        options:
+          - text: Nur der Senat von Rom
+            correct: false
+            info: Das -que bedeutet „und“. Das Volk gehört also dazu.
+          - text: Nur das Volk von Rom
+            correct: false
+            info: S steht für senātus, den Senat. Er gehört dazu.
+          - text: Senat und Volk von Rom
+            correct: true
+            info: Senātus Populusque Rōmānus heißt „Senat und Volk von Rom“.
+        explanation: SPQR nennt beide, die zusammen Rom bildeten, den Senat und das Volk.
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du erklärst die Aufgaben von Konsuln, Senat und Volksversammlung. Aber durften alle
+          Bürger gleich viel mitbestimmen? Auf der nächsten Seite erfährst du, wie die Plebejer um ihre Rechte kämpften.

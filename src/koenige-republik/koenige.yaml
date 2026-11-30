@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sieben Könige – nach der Sage
+description: "Jahre vor Christi Geburt auf der Zeitleiste ordnen und erzählen, wie Rom nach der Sage von sieben Königen regiert wurde."
+competencies: [koenigszeit-und-republik]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Reise auf der Zeitleiste beginnt
+    blocks:
+      - type: text
+        text: |
+          Nach der Sage gründete Romulus 753 v. Chr. (vor Christi Geburt) die Stadt Rom. Danach regierten Könige. Ein *König* herrscht
+          allein, meist bis zu seinem Tod. *Überliefert* heißt: weitererzählt und viel später aufgeschrieben.
+
+          **Auf dieser Seite lernst du**, Jahre vor Christi Geburt zu ordnen und zu erzählen, wie Rom nach der Sage
+          von Königen regiert wurde.
+      - type: table
+        caption: "Steckbrief: Numa Pompilius"
+        rowHeaders: true
+        rows:
+          - [Name, Numa Pompilius]
+          - [Wer?, der zweite König Roms nach Romulus]
+          - [Lebte, um 700 v. Chr. (überliefert)]
+          - [Bekannt für, "Frieden; er teilte das Jahr in 12 Monate"]
+          - [Sage oder Geschichte?, Sage]
+      - type: single-choice
+        id: koenige-einstieg
+        text: Was war früher, das Jahr 753 v. Chr. oder das Jahr 509 v. Chr.?
+        options:
+          - text: 509 v. Chr.
+            correct: false
+            info: 509 ist die kleinere Zahl. Vor Christi Geburt zählt man aber rückwärts.
+          - text: Beide Jahre liegen gleich weit zurück.
+            correct: false
+            info: Es sind verschiedene Jahre, also liegen sie verschieden weit zurück.
+          - text: 753 v. Chr.
+            correct: true
+            info: Vor Christi Geburt gilt, je größer die Zahl, desto früher.
+        explanation: Vor Christi Geburt zählt man rückwärts. 753 v. Chr. liegt weiter zurück.
+
+  - type: section
+    id: erklaerung
+    title: Rückwärts zählen und sieben Könige
+    blocks:
+      - type: text
+        text: |
+          *v. Chr.* heißt „vor Christi Geburt“, *n. Chr.* „nach Christi Geburt“. Die ganze Zeitleiste reicht bis
+          476 n. Chr., dem Ende des Römischen Reiches im Westen. Sie ist maßstäblich: Gleich lange Strecken bedeuten gleich viele Jahre.
+      - type: figure
+        image: images/zeitleiste-gesamt-1.svg
+        alt: Ein langer Balken von 753 v. Chr. bis 476 n. Chr. Ein senkrechter Strich markiert Christi Geburt. Das erste Stück links ist orange, darüber steht „Hier stehen wir“. Der Rest ist grau.
+        caption: "Orange ist Kapitel 1, „Von den Königen zur Republik“. Dort stehen wir. Grau sind die späteren Kapitel."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Vor Christi Geburt zählt man rückwärts wie bei einem Countdown: 753, 752 … 1 v. Chr. Danach kommt keine
+          Null, sondern gleich 1 n. Chr. Vom Anfang von 3 v. Chr. bis zum Anfang von 3 n. Chr. vergehen also
+          5 Jahre: 3, 2, 1 v. Chr., 1, 2 n. Chr.
+
+          Der Ausschnitt vergrößert die Zeit von 800 bis 200 v. Chr.
+      - type: figure
+        image: images/zeitleiste-k1-1.svg
+        alt: "Ausschnitt der Zeitleiste von 800 bis 200 v. Chr., Striche alle 100 Jahre. Die Zahlen werden nach rechts kleiner. Ein weißer, gestrichelter Punkt bei 753: Gründung Roms. Ein gelbes Band mit gestricheltem Rand: Königszeit."
+        caption: Punkt = Ereignis, Band = Zeitabschnitt. Weiß und gestrichelt = nur unsicher überliefert.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Der Geschichtsschreiber *Livius* lebte um Christi Geburt. Nach ihm regierten sieben Könige:
+
+          1. Romulus, der Gründer
+          2. Numa Pompilius
+          3. Tullus Hostilius
+          4. Ancus Marcius
+          5. Tarquinius Priscus
+          6. Servius Tullius
+          7. Tarquinius Superbus
+
+          Livius schrieb fast 500 Jahre nach dem letzten König. Die Königszeit endete 509 v. Chr. (überliefert).
+
+          Rom lag am Tiber, am Rand von Latium, dem Land der Latiner. Numa war ein Sabiner, die beiden Tarquinier
+          stammten von den Etruskern, zwei Nachbarvölkern Roms (überliefert).
+      - type: figure
+        image: images/karte-1.svg
+        alt: Schematische Karte von Italien. Rom ist ein roter Punkt am Fluss Tiber, am Rand der Landschaft Latium. Nördlich des Tiber wohnen die Etrusker, nordöstlich von Rom die Sabiner, südöstlich die Latiner. Das Meer ist blau.
+        caption: Rom und seine Nachbarn um 500 v. Chr. Rom ist eine Stadt unter vielen.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Vor Christi Geburt: je größer die Zahl, desto früher. Ein Jahr 0 gibt es nicht. Die Könige sind nur
+              überliefert, nicht bewiesen.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          Ein Strich über dem Vokal heißt: lang sprechen (*rēx* wie „Reeks“). *Ch* sprichst du wie k. Nach Christi
+          Geburt zählten die Römer selbst noch nicht, das kam viel später auf.
+      - type: vocabulary
+        caption: Könige und Jahre
+        languages: { source: de, target: la }
+        entries:
+          - { target: rēx, source: König, gender: m, forms: [rēgis] }
+          - { target: Rōma, source: Rom, gender: f }
+          - { target: annus, source: Jahr, gender: m }
+          - { target: ante Chrīstum nātum, source: vor Christi Geburt }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: koenige-woerter
+        text: Welches deutsche Wort passt zum lateinischen?
+        pairs:
+          - { left: rēx, right: König }
+          - { left: annus, right: Jahr }
+          - { left: Rōma, right: Rom }
+          - { left: ante Chrīstum nātum, right: vor Christi Geburt }
+        explanation: "rēx = König, annus = Jahr, Rōma = Rom, ante Chrīstum nātum = vor Christi Geburt."
+      - type: ordering
+        id: koenige-ordnen
+        text: Ordne die Jahre. Das früheste kommt zuerst.
+        items:
+          - 200 v. Chr.
+          - 90 v. Chr.
+          - 5 v. Chr.
+          - 30 n. Chr.
+        explanation: Vor Christi Geburt kommt die größte Zahl zuerst. 30 n. Chr. ist das späteste Jahr.
+      - type: single-choice
+        id: koenige-quelle
+        text: Woher wissen wir von den sieben Königen Roms?
+        options:
+          - text: Aus Tagebüchern, die die Könige selbst schrieben
+            correct: false
+            info: Solche Tagebücher gibt es nicht.
+          - text: Aus Erzählungen, die Livius viel später aufschrieb
+            correct: true
+            info: Livius schrieb auf, was die Römer erzählten.
+          - text: Aus Ausgrabungen, die jeden König beweisen
+            correct: false
+            info: Funde zeigen eine frühe Siedlung, aber keine sieben Könige.
+        explanation: Die Könige sind überliefert, vor allem von Livius.
+      - type: true-false
+        id: koenige-herkunft
+        text: Alle sieben Könige stammten nach der Überlieferung aus Rom.
+        answer: false
+        hint: Lies den Text vor der Karte noch einmal.
+        explanation: Numa war ein Sabiner, die Tarquinier stammten von den Etruskern.
+      - type: number
+        id: koenige-dauer
+        text: Nach der Überlieferung regierten Könige von 753 v. Chr. bis 509 v. Chr. Wie viele Jahre dauerte die Königszeit?
+        answer: 244
+        tolerance: 0
+        unit: Jahre
+        mistakes:
+          - answer: 1262
+            message: Du hast addiert. Beide Jahre liegen vor Christi Geburt, also abziehen.
+          - answer: 245
+            message: Fast. Rechne 753 minus 509 genau nach.
+          - answer: 253
+            message: Du hast mit 500 gerechnet. Nimm 509 aus der Aufgabe.
+        hint: Rechne große Zahl minus kleine Zahl.
+        explanation: 753 − 509 = 244 Jahre.
+      - type: number
+        id: koenige-ueber-null
+        text: Wie viele Jahre vergehen vom Anfang des Jahres 40 v. Chr. bis zum Anfang des Jahres 30 n. Chr.?
+        answer: 69
+        tolerance: 0
+        unit: Jahre
+        mistakes:
+          - answer: 10
+            message: Die Jahre liegen auf beiden Seiten von Christi Geburt. Zähle sie zusammen.
+          - answer: 70
+            message: Fast. Es gibt kein Jahr 0, ziehe darum 1 ab.
+        hint: Denk an das Beispiel mit 3 v. Chr. und 3 n. Chr.
+        explanation: 40 + 30 = 70, ohne Jahr 0 also 69 Jahre.
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du ordnest Jahre und rechnest Abstände aus. Du weißt, dass die Könige nur
+          überliefert sind. Auf der nächsten Seite erfährst du, warum der siebte König der letzte war.
