@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der letzte König
+description: "Warum die Römer nach der Sage ihren letzten König vertrieben und keinen König mehr wollten: Tarquinius Superbus, Brutus und die rēs pūblica."
+competencies: [koenigszeit-und-republik]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein König, der niemanden fragt
+    blocks:
+      - type: text
+        text: |
+          Der siebte König, Tarquinius Superbus, war der letzte. Ein Verwandter von ihm führte die Römer gegen ihn an:
+          Brutus.
+
+          **Auf dieser Seite lernst du**, warum die Römer nach der Sage ihren König vertrieben und keinen König mehr
+          wollten.
+      - type: table
+        caption: "Steckbrief: Lucius Junius Brutus"
+        rowHeaders: true
+        rows:
+          - [Name, Lucius Junius Brutus]
+          - [Wer?, ein Neffe des letzten Königs]
+          - [Lebte, um 509 v. Chr. (überliefert)]
+          - [Bekannt für, vertrieb den letzten König aus Rom]
+          - [Sage oder Geschichte?, Sage]
+      - type: single-choice
+        id: vertreibung-einstieg
+        text: Ein Anführer befiehlt nur noch und fragt niemanden mehr. Was wollen die anderen wohl am ehesten?
+        options:
+          - text: Ihm noch mehr Macht geben
+            correct: false
+            info: Dann könnte er noch mehr allein bestimmen. Das wollen die anderen gerade nicht.
+          - text: Ihn absetzen und so etwas künftig verhindern
+            correct: true
+            info: Sie wollen nicht mehr von einem Einzelnen bestimmt werden.
+          - text: Alles so lassen, wie es ist
+            correct: false
+            info: Dann bliebe der Ärger. Wer sich übergangen fühlt, will etwas ändern.
+        explanation: So ging es nach der Sage auch den Römern mit ihrem letzten König.
+
+  - type: section
+    id: erklaerung
+    title: Die Römer vertreiben den König
+    blocks:
+      - type: text
+        text: |
+          *Superbus* heißt „hochmütig“. Nach Livius fragte Tarquinius den Rat der älteren Männer nicht mehr. Über
+          Krieg und Frieden entschied er allein, und er ließ Gegner töten.
+
+          Dann geschah nach der Sage dies: Ein Sohn des Königs tat der Römerin Lucretia schweres Unrecht an. Lucretia
+          starb, und ihr Tod empörte die Römer. Brutus rief das Volk zusammen. Die Römer vertrieben den König und seine
+          Familie aus Rom. Brutus ließ sie schwören: Nie wieder soll in Rom ein König herrschen.
+      - type: figure
+        image: images/zeitleiste-k1-2.svg
+        alt: "Ausschnitt der Zeitleiste von 800 bis 200 v. Chr. Gestrichelte Punkte bei 753: Gründung Roms und bei 509: Der letzte König wird vertrieben. Ein gelbes, gestricheltes Band Königszeit bis 509, danach ein blaues Band Republik mit Pfeil über den Rand hinaus."
+        caption: Die Zeitleiste wächst. Neu ist der Punkt bei 509 und das blaue Band der Republik. Der Pfeil zeigt, dass die Republik noch lange weiterging.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Die Römer nannten das *lībertās*, Freiheit. Rom gehörte jetzt nicht mehr einem Herrscher. Es war die
+          *rēs pūblica*, wörtlich „die öffentliche Sache“, also die Sache aller Bürger. Daher kommt unser Wort
+          *Republik*. Wer in der Republik bestimmte, erfährst du auf der nächsten Seite.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Lucretia, Brutus und das Jahr 509 v. Chr. sind überliefert, vieles davon ist Sage. Die meisten Forscher
+              glauben aber: Rom hatte früher Könige und wurde um 500 v. Chr. eine Republik.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei *rēs pūblica* sind e und u lang. *Superbus* betonst du auf der zweiten Silbe, also su-PER-bus.
+      - type: vocabulary
+        caption: Der letzte König
+        languages: { source: de, target: la }
+        entries:
+          - { target: superbus, source: hochmütig }
+          - { target: rēs pūblica, source: "Republik (die öffentliche Sache)", gender: f }
+          - { target: lībertās, source: Freiheit, gender: f }
+          - { target: rēx, source: König, gender: m, forms: [rēgis] }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: vertreibung-woerter
+        text: Welches deutsche Wort passt zum lateinischen?
+        pairs:
+          - { left: lībertās, right: Freiheit }
+          - { left: superbus, right: hochmütig }
+          - { left: rēx, right: König }
+          - { left: rēs pūblica, right: die öffentliche Sache }
+        explanation: "lībertās = Freiheit, superbus = hochmütig, rēx = König, rēs pūblica = die öffentliche Sache."
+      - type: ordering
+        id: vertreibung-ablauf
+        text: Bringe die Sage in die richtige Reihenfolge.
+        items:
+          - Tarquinius regiert hart und fragt niemanden.
+          - Die Römer sind empört.
+          - Brutus ruft das Volk zusammen.
+          - Der König und seine Familie müssen Rom verlassen.
+          - Die Römer schwören, nie wieder einen König zu dulden.
+        explanation: Erst regiert der König hochmütig, dann sind die Römer empört. Brutus ruft das Volk zusammen, der König wird vertrieben, und zum Schluss schwören die Römer.
+      - type: multiple-choice
+        id: vertreibung-gruende
+        text: Warum wollten die Römer danach keinen König mehr? Wähle alle passenden Gründe.
+        options:
+          - text: Ein König allein konnte seine Macht missbrauchen.
+            correct: true
+            info: Tarquinius hatte gezeigt, was ein König allein tun kann.
+          - text: Rom hatte kein Geld mehr für einen König.
+            correct: false
+            info: Davon erzählt die Sage nichts. Es ging um Macht, nicht um Geld.
+          - text: Der letzte König hatte niemanden mehr um Rat gefragt.
+            correct: true
+            info: Er entschied allein, sogar über Krieg und Frieden.
+          - text: Die Nachbarn hatten es den Römern verboten.
+            correct: false
+            info: Die Römer entschieden das selbst und schworen es sich gegenseitig.
+        explanation: Die Römer wollten nicht mehr, dass einer allein über alle bestimmt.
+      - type: language-task
+        id: vertreibung-luecken
+        languages: { source: de, target: la }
+        mode: gap
+        task: "Setze das lateinische Wort ein. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - cue: hochmütig
+            target: Der letzte König hieß Tarquinius [Superbus].
+          - cue: die öffentliche Sache
+            target: Ohne König war Rom eine [rēs pūblica].
+            mistakes:
+              - answer: res publika
+                message: pūblica schreibt man mit c.
+          - cue: Freiheit
+            target: Die Römer feierten ihre [lībertās].
+            mistakes:
+              - answer: rex
+                message: rēx heißt König. Gesucht ist das Wort für Freiheit.
+        explanation: "superbus = hochmütig, rēs pūblica = die öffentliche Sache, lībertās = Freiheit."
+      - type: true-false
+        id: vertreibung-republik
+        text: In der rēs pūblica gehörte Rom einem einzigen Herrscher.
+        answer: false
+        hint: Überlege, was „die öffentliche Sache“ bedeutet.
+        explanation: rēs pūblica heißt „die öffentliche Sache“. Rom war die Sache aller Bürger, nicht eines Herrschers.
+      - type: single-choice
+        id: vertreibung-heute
+        text: Deutschland heißt heute „Bundesrepublik“. Was hat es mit der römischen rēs pūblica gemeinsam?
+        options:
+          - text: Es hat einen König, der nur ein Jahr regiert.
+            correct: false
+            info: Deutschland hat keinen König, auch nicht für ein Jahr.
+          - text: Die Bürger müssen jedes Jahr schwören.
+            correct: false
+            info: Einen solchen Schwur gibt es nicht. Die Römer schworen nach der Sage einmal, keinen König zu dulden.
+          - text: Es gibt keinen König, der Staat ist Sache aller.
+            correct: true
+            info: Das Wort Republik kommt von rēs pūblica, der Sache aller Bürger.
+        explanation: Eine Republik hat keinen König. Wie viel die Bürger mitbestimmen, ist heute aber anders als in Rom.
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du erzählst, warum die Römer nach der Sage ihren König vertrieben, und erklärst das
+          Wort rēs pūblica. Auf der nächsten Seite erfährst du, wer statt des Königs bestimmte.
