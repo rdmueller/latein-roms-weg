@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "strand": "latein/antike-kultur",
+  "pages": [
+    {
+      "path": "koenige-republik/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/gruendungsmythos",
+        "latein/patrone-und-klienten"
+      ]
+    },
+    {
+      "path": "koenige-republik/koenige/",
+      "title": "Sieben Könige – nach der Sage",
+      "competencies": [
+        "koenigszeit-und-republik"
+      ]
+    },
+    {
+      "path": "koenige-republik/vertreibung/",
+      "title": "Der letzte König",
+      "competencies": [
+        "koenigszeit-und-republik"
+      ]
+    },
+    {
+      "path": "koenige-republik/senat-konsuln-volk/",
+      "title": "Senat, Konsuln und Volk",
+      "competencies": [
+        "senat-und-magistrate"
+      ]
+    },
+    {
+      "path": "koenige-republik/volkstribunen/",
+      "title": "Die Volkstribunen",
+      "competencies": [
+        "senat-und-magistrate"
+      ]
+    }
+  ]
+}
