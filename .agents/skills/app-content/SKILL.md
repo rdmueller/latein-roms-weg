@@ -153,14 +153,15 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
   `#8e6bb0`, noch nicht behandelte Zeit grau `#cccccc`. Verfassungsschaubild: Senat lila `#8e6bb0`, Konsuln rot
   `#c0392b`, Volksversammlung blau `#4a7fb5`, Volkstribunen grün `#5a9e6f`.
 - Zeitleiste:
-  - Daten in `src/data/ereignisse.yaml` (je Faktum ein Datensatz: `id`, `jahr` – negativ = v. Chr., `bis` – Ende bei
+  - Daten in `daten/ereignisse.yaml` (außerhalb von `src/`, weil kein Block sie liest; je Faktum ein Datensatz: `id`, `jahr` – negativ = v. Chr., `bis` – Ende bei
     Abschnitten, `titel`, `art` – `ereignis` oder `abschnitt`, `kapitel`, `sage` – true/false).
-  - `node scripts/zeitleiste.mjs` erzeugt `zeitleiste-gesamt-<k>.svg` (ganze Spanne 753 v. – 476 n. Chr.
+  - `node scripts/zeitleiste.ts` erzeugt `zeitleiste-gesamt-<k>.svg` (ganze Spanne 753 v. – 476 n. Chr.
     maßstäblich, Marke „Christi Geburt“, Kapitel 1…k farbig, Schild „Hier stehen wir“) und die Ausschnitte
     `zeitleiste-k1-<n>.svg` (800–250 v. Chr., Titel „Ausschnitt, vergrößert“; n = Stand nach Seite n).
   - Punkt = Ereignis, Band = Zeitabschnitt, gestrichelt = Sage oder unsichere Überlieferung.
-- `karte-1.svg` (Seite `koenige`): Italien schematisch, Tiber, Rom rot in Latium; Nachbarn Etrusker, Sabiner,
-  Latiner. Kapitel 3 fügt `karte-2…` an.
+- `karte-1.svg` (Seite `koenige`): Italien schematisch (Küstenpolygone aus Längen-/Breitengraden, 55 px je Längengrad,
+  74 px je Breitengrad, Ausschnitt 7–18,6° O, 36,6–46° N), Tiber, Rom rot in Latium (orange gestrichelt); Nachbarn
+  Etrusker, Sabiner, Latiner; Namen im SVG mit weißem Rand. Kapitel 3 kopiert die Polygone für `karte-2…`.
 - `verfassung-1.svg` (Seite `senat-konsuln-volk`), `verfassung-2.svg` (Seite `volkstribunen`, + Volkstribunen mit
   „Veto!“). Kapitel 2: `verfassung-3` (Ämterleiter), `verfassung-4` (Prinzipat).
 - Kein Bild beantwortet eine Übung seiner Seite. Jede Form und Farbe erklärt der Text oder die Bildunterschrift. `alt`
@@ -184,7 +185,8 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
 1. Branch `increment/<stufe>` von `main`; `npx --no -- lernapps plan new <name>`.
 2. Kompetenzen aus `map/latein.yaml` mit id und Wortlaut übernehmen; Kapitelordner nach „Competencies“ mit
    `chapter.yaml`; in `src/app.yaml` unter `chapters` anfügen.
-3. Ereignisse in `src/data/ereignisse.yaml` mit `kapitel: <n>` anfügen; `node scripts/zeitleiste.mjs`; den neuen
+3. Ereignisse in `daten/ereignisse.yaml` mit `kapitel: <n>` und `stand` anfügen, das Kapitel in `KAPITEL` von
+   `scripts/zeitleiste.ts` eintragen; `node scripts/zeitleiste.ts`; den neuen
    Überblick `zeitleiste-gesamt-<n>.svg` auf der ersten Seite des Kapitels, Ausschnitte `zeitleiste-k<n>-…` auf den
    Seiten (Spanne im Skript eintragen).
 4. Karte und Verfassungsschaubild als neue Stufe zeichnen (Farben oben), alte Dateien bleiben.

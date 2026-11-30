@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 826" width="640" height="826" font-family="Georgia, 'Times New Roman', serif" role="img">
+<title>Schematische Karte von Italien um 500 v. Chr. Rom ist ein roter Punkt am Fluss Tiber in der Landschaft Latium, dem Land der Latiner. Nördlich des Tiber wohnen die Etrusker, nordöstlich von Rom die Sabiner.</title>
+<rect width="640" height="696" fill="#cfe3ef"/>
+<rect y="696" width="640" height="130" fill="#ffffff"/>
+<polygon points="0.0,166.5 27.5,164.3 104.5,118.4 154.0,140.6 181.5,185.0 192.5,229.4 231.0,266.4 264.0,288.6 288.8,316.0 308.0,336.7 332.8,353.0 361.4,355.2 398.8,382.6 403.1,399.6 427.3,393.7 455.4,441.8 496.7,491.4 485.6,546.1 475.8,584.6 498.3,597.9 528.0,532.8 561.0,515.8 522.5,462.5 561.0,409.2 603.9,440.3 624.8,458.8 632.5,432.9 602.2,396.6 542.9,360.4 490.6,323.4 504.9,303.4 440.0,296.0 397.1,261.2 357.5,176.1 306.4,143.6 291.5,116.9 302.5,77.7 293.1,41.4 372.3,25.9 372.3,0.0 0.0,0.0" fill="#eadfc4" stroke="#8a7f60" stroke-width="1.5"/>
+<polygon points="297.0,606.8 302.5,590.5 349.8,583.1 386.6,589.0 475.8,572.0 455.4,603.1 444.9,629.0 455.9,660.8 447.2,689.7 398.8,660.8 361.9,644.5 307.4,617.9" fill="#eadfc4" stroke="#8a7f60" stroke-width="1.5"/>
+<polygon points="77.0,355.2 120.4,352.2 137.5,375.9 155.7,404.8 148.5,448.4 138.6,510.6 116.0,502.5 90.2,527.6 77.0,513.6 79.7,451.4 63.8,402.6 67.1,374.4 94.1,376.7" fill="#eadfc4" stroke="#8a7f60" stroke-width="1.5"/>
+<polygon points="132.0,222.0 134.7,244.2 140.3,288.6 118.8,341.1 95.2,301.9 96.2,253.8 126.5,245.7" fill="#eadfc4" stroke="#8a7f60" stroke-width="1.5"/>
+<polygon points="372.3,0.0 372.3,25.9 412.5,51.8 451.0,125.8 517.0,185.0 577.5,222.0 638.0,259.0 638.0,0.0" fill="#eadfc4" stroke="#8a7f60" stroke-width="1.5"/>
+<polygon points="288.8,316.0 308.0,292.3 324.5,296.0 352.0,318.2 363.0,347.8 332.8,353.0 308.0,336.7" fill="#f2c9a0" stroke="#b5651d" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="288.2,315.2 301.4,304.1 305.8,281.2 298.1,251.6 291.5,214.6 283.2,177.6" fill="none" stroke="#3a78b5" stroke-width="4"/>
+<circle cx="301.4" cy="304.1" r="10" fill="#c0392b" stroke="#ffffff" stroke-width="2"/>
+<text x="231" y="189" font-size="24" fill="#222" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">Etrusker</text>
+<text x="349" y="263" font-size="24" fill="#222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">Sabiner</text>
+<text x="330" y="366" font-size="24" fill="#222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">Latiner</text>
+<text x="308" y="204" font-size="24" fill="#222" text-anchor="start" font-style="italic" stroke="#ffffff" stroke-width="6" paint-order="stroke">Tiber</text>
+<text x="285" y="312" font-size="30" fill="#222" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="6" paint-order="stroke">Rom</text>
+<text x="237" y="474" font-size="24" fill="#222" text-anchor="middle" font-style="italic" stroke="#ffffff" stroke-width="6" paint-order="stroke">Meer</text>
+<text x="440" y="148" font-size="24" fill="#222" text-anchor="middle" font-style="italic" stroke="#ffffff" stroke-width="6" paint-order="stroke">Meer</text>
+<circle cx="60" cy="724" r="10" fill="#c0392b"/>
+<text x="92" y="732" font-size="24" fill="#222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">die Stadt Rom</text>
+<rect x="40" y="758" width="40" height="22" fill="#f2c9a0" stroke="#b5651d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="92" y="776" font-size="24" fill="#222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">Latium, das Land der Latiner</text>
+<line x1="40" y1="812" x2="80" y2="812" stroke="#3a78b5" stroke-width="4"/>
+<text x="92" y="820" font-size="24" fill="#222" text-anchor="start" stroke="#ffffff" stroke-width="6" paint-order="stroke">Fluss Tiber</text>
+</svg>

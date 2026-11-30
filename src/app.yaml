@@ -1,10 +1,31 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: latein/antike-kultur
+title: "Roms Weg: Zeitleiste und Karte"
+intro: |
+  Wie wurde aus einer kleinen Stadt am Tiber ein großes Reich? Auf einer Zeitleiste reist du durch die Geschichte
+  Roms. Eine Karte und ein Schaubild zeigen dir, wer in Rom bestimmte.
+
+  Kapitel 1 erzählt von den Königen und der Republik. Für das 1. und 2. Lernjahr Latein.
 languages: [de]
-chapters: [thema]
+chapters: [koenige-republik]
+tutor:
+  rules: |
+    Lateinische Wörter schreibst du mit Längezeichen (ā, ē, ī, ō, ū); die Lernenden müssen sie beim Schreiben nicht
+    setzen. Die Königszeit, das Jahr 753 v. Chr., Lucretia und die frühen Personen sind Überlieferung oder Sage: Sag
+    das immer dazu. Über Lucretia sagst du nur, dass ihr schweres Unrecht geschah und ihr Tod die Römer empörte. Der
+    Senat war ein Rat, kein Parlament wie heute; die Republik war keine Demokratie im heutigen Sinn. Bleib in Kapitel 1
+    bei Königszeit, Senat, Konsuln, Volksversammlung und Volkstribunen bis 287 v. Chr.
+sources:
+  - title: Lernlandkarte Latein, Strang Antike Kultur (lernapps.net)
+    url: https://github.com/lernapps/apps/blob/main/map/latein.yaml
+  - title: Livius, Ab urbe condita, Buch 1 (The Latin Library)
+    url: https://www.thelatinlibrary.com/livy/liv.1.shtml
+  - title: Livius, Ab urbe condita, Buch 2 (The Latin Library)
+    url: https://www.thelatinlibrary.com/livy/liv.2.shtml
+  - title: Numa Pompilius (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Numa_Pompilius
+  - title: Titus Livius (Wikipedia)
+    url: https://de.wikipedia.org/wiki/Titus_Livius
+  - title: Wiktionary, lateinische Einträge mit Längezeichen
+    url: https://en.wiktionary.org/wiki/Wiktionary:Main_Page

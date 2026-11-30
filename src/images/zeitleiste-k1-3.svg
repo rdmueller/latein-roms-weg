@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 564" width="640" height="564" font-family="Georgia, 'Times New Roman', serif" role="img">
+<title>Ausschnitt der Zeitleiste von 800 v. Chr. bis 250 v. Chr., vergrößert, Striche alle 100 Jahre. Band Königszeit von 753 v. Chr. bis 509 v. Chr., gestrichelt; Band Republik von 509 v. Chr. über den Rand hinaus; Band Ständekämpfe von 494 v. Chr. bis 287 v. Chr.; Punkt 753 v. Chr.: Gründung Roms, gestrichelt; Punkt 509 v. Chr.: Der letzte König wird vertrieben, gestrichelt; Punkt 494 v. Chr.: Auszug der Plebejer, gestrichelt; Punkt 287 v. Chr.: Ende der Ständekämpfe.</title>
+<rect width="640" height="564" fill="#ffffff"/>
+<text x="40" y="40" font-size="28" font-weight="bold" fill="#222">Ausschnitt, vergrößert: 800 bis 250 v. Chr.</text>
+<rect x="87.9" y="150" width="248.4" height="36" fill="#e9c46a" stroke="#222" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="212.1" y="176" font-size="24" fill="#222" text-anchor="middle">Königszeit</text>
+<rect x="336.3" y="150" width="249.7" height="36" fill="#4a7fb5" stroke="#222" stroke-width="2" />
+<path d="M 586.0 146 L 600.0 168 L 586.0 190 Z" fill="#4a7fb5" stroke="#222" stroke-width="2"/>
+<text x="461.1" y="176" font-size="24" fill="#ffffff" text-anchor="middle">Republik</text>
+<rect x="351.6" y="106" width="210.8" height="36" fill="#5a9e6f" stroke="#222" stroke-width="2" />
+<text x="456.9" y="132" font-size="24" fill="#ffffff" text-anchor="middle">Ständekämpfe</text>
+<line x1="40" y1="196" x2="600" y2="196" stroke="#222" stroke-width="3"/>
+<line x1="40.0" y1="188" x2="40.0" y2="204" stroke="#222" stroke-width="2"/>
+<text x="40.0" y="230" font-size="24" fill="#222" text-anchor="middle">800</text>
+<line x1="141.8" y1="188" x2="141.8" y2="204" stroke="#222" stroke-width="2"/>
+<text x="141.8" y="230" font-size="24" fill="#222" text-anchor="middle">700</text>
+<line x1="243.6" y1="188" x2="243.6" y2="204" stroke="#222" stroke-width="2"/>
+<text x="243.6" y="230" font-size="24" fill="#222" text-anchor="middle">600</text>
+<line x1="345.5" y1="188" x2="345.5" y2="204" stroke="#222" stroke-width="2"/>
+<text x="345.5" y="230" font-size="24" fill="#222" text-anchor="middle">500</text>
+<line x1="447.3" y1="188" x2="447.3" y2="204" stroke="#222" stroke-width="2"/>
+<text x="447.3" y="230" font-size="24" fill="#222" text-anchor="middle">400</text>
+<line x1="549.1" y1="188" x2="549.1" y2="204" stroke="#222" stroke-width="2"/>
+<text x="549.1" y="230" font-size="24" fill="#222" text-anchor="middle">300</text>
+<line x1="87.9" y1="196" x2="87.9" y2="254" stroke="#666" stroke-width="1.5"/>
+<circle cx="87.9" cy="196" r="9" fill="#ffffff" stroke="#222" stroke-width="3" stroke-dasharray="4 3"/>
+<line x1="336.3" y1="196" x2="336.3" y2="292" stroke="#666" stroke-width="1.5"/>
+<circle cx="336.3" cy="196" r="9" fill="#ffffff" stroke="#222" stroke-width="3" stroke-dasharray="4 3"/>
+<line x1="351.6" y1="196" x2="351.6" y2="330" stroke="#666" stroke-width="1.5"/>
+<circle cx="351.6" cy="196" r="9" fill="#ffffff" stroke="#222" stroke-width="3" stroke-dasharray="4 3"/>
+<line x1="562.3" y1="196" x2="562.3" y2="368" stroke="#666" stroke-width="1.5"/>
+<circle cx="562.3" cy="196" r="9" fill="#222" stroke="#222" stroke-width="3" />
+<text x="67.9" y="274" font-size="24" fill="#222" stroke="#ffffff" stroke-width="7" paint-order="stroke">753: Gründung Roms</text>
+<text x="204.5" y="312" font-size="24" fill="#222" stroke="#ffffff" stroke-width="7" paint-order="stroke">509: Der letzte König wird vertrieben</text>
+<text x="331.6" y="350" font-size="24" fill="#222" stroke="#ffffff" stroke-width="7" paint-order="stroke">494: Auszug der Plebejer</text>
+<text x="331.0" y="388" font-size="24" fill="#222" stroke="#ffffff" stroke-width="7" paint-order="stroke">287: Ende der Ständekämpfe</text>
+<g transform="translate(40 446)"><circle cx="20" cy="2" r="9" fill="#222"/></g>
+<text x="92.0" y="454" font-size="24" fill="#222" >Punkt: ein Ereignis</text>
+<g transform="translate(40 482)"><rect x="0" y="-8" width="40" height="22" fill="#e9c46a" stroke="#222"/></g>
+<text x="92.0" y="490" font-size="24" fill="#222" >Band: ein Zeitabschnitt</text>
+<g transform="translate(40 518)"><rect x="0" y="-8" width="40" height="22" fill="#ffffff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/></g>
+<text x="92.0" y="526" font-size="24" fill="#222" >gestrichelt: nach der Sage</text>
+</svg>
