@@ -13,14 +13,15 @@ blocks:
         rows:
           - [Name, Numa Pompilius]
           - [Wer?, der zweite König Roms nach Romulus]
-          - [Lebte, nach der Sage um 700 v. Chr.]
+          - [Lebte, nach der Überlieferung um 700 v. Chr.]
           - [Bekannt für, "Frieden; er teilte das Jahr in 12 Monate ein"]
           - [Wer erzählt von ihm?, der Geschichtsschreiber Livius]
           - [Sage oder Geschichte?, "Sage: Ob es Numa gab, weiß niemand."]
       - type: text
         text: |
-          Rom wurde nach der Sage 753 v. Chr. gegründet. Das weißt du schon. Danach regierten Könige, zum Beispiel
-          Numa Pompilius. Ein *König* herrscht allein und bis zu seinem Tod.
+          Nach der Sage gründete Romulus die Stadt Rom, nach der Überlieferung im Jahr 753 v. Chr. Das weißt du
+          schon. Danach regierten Könige, zum Beispiel Numa Pompilius. Ein *König* herrscht allein, meist bis zu
+          seinem Tod.
 
           **Auf dieser Seite lernst du**, Jahre vor Christi Geburt zu ordnen und zu erzählen, wie Rom nach der Sage
           von Königen regiert wurde.
@@ -46,7 +47,7 @@ blocks:
       - type: text
         text: |
           Die Abkürzung *v. Chr.* heißt „vor Christi Geburt“, *n. Chr.* heißt „nach Christi Geburt“. Die ganze
-          Zeitleiste zeigt Roms Geschichte von 753 v. Chr. bis 476 n. Chr. Sie ist maßstäblich: Gleich lange
+          Zeitleiste zeigt Roms Geschichte von 753 v. Chr. bis zum Ende des Römischen Reiches im Westen 476 n. Chr. Sie ist maßstäblich: Gleich lange
           Strecken bedeuten gleich viele Jahre.
       - type: figure
         image: images/zeitleiste-gesamt-1.svg
@@ -64,7 +65,7 @@ blocks:
       - type: figure
         image: images/zeitleiste-k1-1.svg
         alt: "Ausschnitt der Zeitleiste von 800 bis 250 v. Chr., Striche alle 100 Jahre. Die Zahlen werden nach rechts kleiner. Ein gestrichelter Punkt bei 753: Gründung Roms. Ein gelbes, gestricheltes Band: Königszeit."
-        caption: Der Ausschnitt, vergrößert. Ein Punkt ist ein Ereignis, ein Band ein Zeitabschnitt. Gestrichelt heißt, wir kennen es nur aus der Sage.
+        caption: Der Ausschnitt, vergrößert. Ein Punkt ist ein Ereignis, ein Band ein Zeitabschnitt. Gestrichelt heißt, wir kennen es nur aus Sage und Überlieferung. Darum ist der Punkt bei 753 weiß und gestrichelt.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
@@ -85,7 +86,7 @@ blocks:
       - type: figure
         image: images/karte-1.svg
         alt: Schematische Karte von Italien. Rom ist ein roter Punkt am Fluss Tiber, in der Landschaft Latium. Nördlich des Tiber wohnen die Etrusker, nordöstlich von Rom die Sabiner, südöstlich die Latiner. Das Meer ist blau.
-        caption: Die Karte der römischen Herrschaft um 500 v. Chr. Rom ist nur eine Stadt in Latium, dem Land der Latiner. Die Nachbarn sind die Etrusker und die Sabiner.
+        caption: "Die Karte, Teil 1: Rom und seine Nachbarn um 500 v. Chr. Rom herrscht noch über kein großes Gebiet. Es ist nur eine Stadt in Latium, dem Land der Latiner. Die Nachbarn sind die Etrusker und die Sabiner."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -94,7 +95,8 @@ blocks:
           - type: text
             text: |
               Vor Christi Geburt gilt, je größer die Zahl, desto früher das Jahr. Ein Jahr 0 gibt es nicht.
-              Die sieben Könige und das Jahr 753 v. Chr. kennen wir nur aus Sagen, nicht aus Funden.
+              Die sieben Könige kennen wir nur aus Sagen, das Jahr 753 v. Chr. aus späteren Berechnungen. Durch
+              Funde bewiesen ist beides nicht.
 
   - type: section
     id: woerter
@@ -103,7 +105,8 @@ blocks:
       - type: text
         text: |
           So sprichst du die Wörter: Ein Strich über dem Vokal heißt, er wird lang gesprochen (*rēx* wie „Reeks“).
-          *Ch* sprichst du wie k, also „Kristum“.
+          *Ch* sprichst du wie k, also „Krīstum“ mit langem i. So zählten die Römer selbst noch nicht: Die Zählung
+          nach Christi Geburt kam erst viele Jahrhunderte später auf.
       - type: vocabulary
         caption: Könige und Jahre
         languages: { source: de, target: la }
@@ -156,7 +159,7 @@ blocks:
         explanation: 753 − 509 = 244. Die Königszeit dauerte nach der Überlieferung 244 Jahre.
       - type: number
         id: koenige-ueber-null
-        text: Ein Römer wurde im Jahr 40 v. Chr. geboren und starb im Jahr 30 n. Chr. Wie viele Jahre liegen zwischen den beiden Jahreszahlen?
+        text: Wie viele Jahre vergingen vom Beginn des Jahres 40 v. Chr. bis zum Beginn des Jahres 30 n. Chr.?
         answer: 69
         tolerance: 0
         unit: Jahre
@@ -164,7 +167,7 @@ blocks:
           - answer: 10
             message: Du hast 40 minus 30 gerechnet. Die Jahre liegen aber auf verschiedenen Seiten von Christi Geburt. Zähle sie zusammen.
           - answer: 70
-            message: Fast. Denk daran, dass es kein Jahr 0 gibt. Ziehe darum 1 ab.
+            message: Fast. Nach 1 v. Chr. kommt gleich 1 n. Chr., ein Jahr 0 gibt es nicht. Ziehe darum 1 ab.
         hint: Bis Christi Geburt sind es 40 Jahre, danach noch 30. Und es gibt kein Jahr 0.
         explanation: 40 + 30 = 70. Weil es kein Jahr 0 gibt, zieht man 1 ab. Es sind 69 Jahre.
       - type: language-task
@@ -183,7 +186,7 @@ blocks:
             target: annus
             mistakes:
               - answer: anus
-                message: Fast. annus schreibt man mit zwei n.
+                message: annus schreibt man mit zwei n. anus ist ein ganz anderes Wort.
         explanation: "König = rēx, Jahr = annus."
       - type: text
         text: |
