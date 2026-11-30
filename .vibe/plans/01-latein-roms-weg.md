@@ -353,14 +353,15 @@ gleiche Abschnitte.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: PR #1 ist gemerged (main = 61bc8fdc7e2866ad53c656ee115cdc1d24aaeb05, Merge-Commit).
+- [x] (skipped: Der Mensch hat PR #1 selbst zusammengeführt (Merge-Commit statt Squash); den Pages-Lauf 46499801424 habe ich bis zum Erfolg beobachtet.) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -394,16 +395,27 @@ fitness:
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden; veröffentlicht (main 61bc8fd, Pages
+grün, https://rdmueller.github.io/latein-roms-weg/ geprüft). Listing-Pull-Request offen (stellt der Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+6: (1) Fund plan-file bestätigt, ohne Plan-Datei weiter committen; (2) Musterseite freigegeben, eine Rechenaufgabe je
+Seite, Fabel als Erzählung, Deutung als Übung; (3) Ausnahme für einen Plan-Commit mit `--no-verify` (vom Auto-Mode
+abgelehnt); (4) Orchestrator committet die Plan-Datei, Inhalt schicken; (5) Plan-Commit erledigt, CI beobachten;
+(6) PR gemergt, App prüfen, Retrospektive. Vier davon betrafen nur den Tooling-Fehler beim Plan-Commit.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Zwei Seiten je Baustein (Textlast), Steckbriefe als Tabelle, kein `timeline`-Block, kein `scope` (Key decisions).
+- Zeitleisten-SVGs per eigenem Skript; die Daten mussten nach `daten/`, weil der Build unbenutzte Dateien in
+  `src/data/` ablehnt (Skills sagen dazu nichts).
+- `@types/node` und `yaml` als devDependencies für das Skript ergänzt (nicht im Template).
+- Karte und Verfassungsschaubild mit einmaligen Python-Skripten außerhalb des Repos gezeichnet; die SVGs sind die Quelle.
+- Plan-Commits blockiert (plan-file vergleicht mit dem Init-Stand mit `<archetype>`); Plan blieb bis zum Commit durch
+  den Orchestrator lokal.
+- Init und Fallback-Kopie wurden vom Auto-Mode abgelehnt; init führte der Orchestrator aus.
+- Der Mensch hat mit Merge-Commit statt Squash zusammengeführt.
+- Die Pages-API ist über den Proxy gesperrt; Pages-Einstellung nicht geprüft, Veröffentlichung über den Pages-Lauf bestätigt.
