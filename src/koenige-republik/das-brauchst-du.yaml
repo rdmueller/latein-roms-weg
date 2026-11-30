@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die Gründungssage Roms und die Stände der Patrizier und Plebejer."
+recap: [latein/gruendungsmythos, latein/patrone-und-klienten]
+blocks:
+  - type: section
+    id: einstieg
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Für dieses Kapitel brauchst du zwei Dinge, die du in anderen Apps lernst. Prüfe dich selbst:
+
+          - **Gründungsmythos Roms:** Ich kann die Sage von Aeneas sowie von Romulus und Remus erzählen und erklären,
+            was sie für das Selbstbild der Römer bedeutet.
+          - **Patrone, Klienten und Stände:** Ich kann das Verhältnis von Patron und Klient und die Stände der
+            Patrizier und Plebejer erklären.
+
+          Unsicher? Dann lies die Erinnerung unten.
+
+  - type: section
+    id: erinnerung
+    title: Zur Erinnerung
+    blocks:
+      - type: text
+        text: |
+          **Die Gründungssage:** Der Trojaner Aeneas floh aus dem brennenden Troja nach Italien. Seine Nachfahren
+          Romulus und Remus wurden als Babys ausgesetzt, eine Wölfin rettete sie. Romulus gründete nach der Sage Rom.
+          Die Römer sahen sich darum als Nachfahren eines Helden.
+
+          **Die Stände:** In Rom gab es zwei Stände, also Gruppen von Bürgern mit unterschiedlichen Rechten. Die
+          *Patrizier* waren alte Adelsfamilien. Die *Plebejer* waren alle anderen Bürger. Ein reicher *Patron* half
+          seinem *Klienten*, der Klient war ihm dafür treu.
+      - type: single-choice
+        id: brauchst-gruender
+        text: Wer gründete nach der Sage die Stadt Rom?
+        options:
+          - text: Aeneas
+            correct: false
+            info: Aeneas kam aus Troja nach Italien. Rom gründete erst ein Nachfahre von ihm.
+          - text: Romulus
+            correct: true
+            info: Nach der Sage gründete Romulus die Stadt und gab ihr seinen Namen.
+          - text: Remus
+            correct: false
+            info: Remus war der Zwillingsbruder von Romulus. Nach der Sage gründete er die Stadt nicht.
+        explanation: Nach der Sage gründete Romulus die Stadt Rom.
+      - type: true-false
+        id: brauchst-plebejer
+        text: Die Plebejer waren die alten Adelsfamilien Roms.
+        answer: false
+        hint: Lies den Absatz über die Stände noch einmal.
+        explanation: Die alten Adelsfamilien waren die Patrizier. Die Plebejer waren alle anderen Bürger.
+      - type: text
+        text: Jetzt kann die Reise auf der Zeitleiste beginnen.

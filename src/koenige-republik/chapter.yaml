@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Von den Königen zur Republik
 summary: Wie Rom nach der Sage von Königen regiert wurde, warum die Römer den letzten König vertrieben und wer in der Republik bestimmte.
-pages: [koenige]
+pages: [das-brauchst-du, koenige]
