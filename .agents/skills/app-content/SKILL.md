@@ -225,8 +225,11 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
 4. Karte und Verfassungsschaubild als neue Stufe zeichnen (Farben oben), alte Dateien bleiben.
 5. Je Seite ein Steckbrief und die Abschnitte von „Content structure“; ab 7-8 dürfen Quellenzitate (`quote`) dazu.
 6. Neue lateinische Wörter mit Makrons in Wiktionary prüfen und in die Tabelle oben eintragen (eine Bedeutung).
-7. Zwei Prüfer: Lernenden-Check und fachliche Prüfung (Geschichts-/Lateinlehrkraft).
-8. `npx --no -- lernapps check`, Commit (Conventional Commits), PR.
+7. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt
+   (Kapitel 1: je Seite drei Übungen, ohne Wiederholungsseite und ohne Übungen, die auf Text oder Bild der Seite
+   verweisen).
+8. Zwei Prüfer: Lernenden-Check und fachliche Prüfung (Geschichts-/Lateinlehrkraft).
+9. `npx --no -- lernapps check`, Commit (Conventional Commits), PR.
 
 ## Rules learned from mistakes
 

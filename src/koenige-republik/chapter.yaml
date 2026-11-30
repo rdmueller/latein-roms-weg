@@ -2,3 +2,21 @@
 title: Von den Königen zur Republik
 summary: Wie Rom nach der Sage von Königen regiert wurde, warum die Römer den letzten König vertrieben und wer in der Republik bestimmte.
 pages: [das-brauchst-du, koenige, vertreibung, senat-konsuln-volk, volkstribunen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /koenige-republik/koenige/#koenige-ordnen
+        - /koenige-republik/koenige/#koenige-dauer
+        - /koenige-republik/koenige/#koenige-quelle
+    - exercises:
+        - /koenige-republik/vertreibung/#vertreibung-ablauf
+        - /koenige-republik/vertreibung/#vertreibung-gruende
+        - /koenige-republik/vertreibung/#vertreibung-luecken
+    - exercises:
+        - /koenige-republik/senat-konsuln-volk/#senat-kollege
+        - /koenige-republik/senat-konsuln-volk/#senat-abstimmen
+        - /koenige-republik/senat-konsuln-volk/#senat-schreiben
+    - exercises:
+        - /koenige-republik/volkstribunen/#tribunen-veto
+        - /koenige-republik/volkstribunen/#tribunen-fabel
+        - /koenige-republik/volkstribunen/#tribunen-dauer
