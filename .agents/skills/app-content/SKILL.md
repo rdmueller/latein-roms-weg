@@ -42,15 +42,29 @@ Wortlaut aus der Karte, nicht umformulieren.
 
 Jede Inhaltsseite hat diese Abschnitte in dieser Reihenfolge (ids fest, Titel passend zur Seite):
 
-1. `einstieg` – Steckbrief der Person der Seite (`table`, 2 Spalten mit Zeilenköpfen: Name, Wer?, Lebte, Bekannt für,
-   Sage oder Geschichte?), nach dem Einleitungstext, ein Satz „**Auf dieser Seite lernst du** …“, dann eine leichte Einstiegsaufgabe aus
-   dem Leben heute oder aus der Zeitleiste, mit Begründung in der Rückmeldung.
+1. `einstieg` – Einleitungstext mit Anschluss an die Seite davor und dem Satz „**Auf dieser Seite lernst du** …“,
+   Steckbrief der Person der Seite (`table`, 2 Spalten mit Zeilenköpfen: Name, Wer?, Lebte, Bekannt für, Sage oder
+   Geschichte?), dann eine leichte Einstiegsaufgabe aus dem Leben heute oder aus der Zeitleiste, mit Begründung.
+   Würde der Steckbrief die Einstiegsaufgabe verraten, steht er am Anfang von `erklaerung` (so auf
+   `senat-konsuln-volk`).
 2. `erklaerung` – kurze Texte (höchstens 4 Textblöcke in Folge) mit dem wachsenden Bild (Zeitleiste, Karte,
    Verfassungsschaubild). Kasten „Merke“ vor den Übungen, wo Lernende sich oft irren.
 3. `woerter` – Text mit Aussprachehinweis (c = k, ae = „ai“, v = w; Länge = Strich), dann `vocabulary` „Wörter für die
    Übungen“ (Latein → Deutsch). Jedes Wort und jeder Begriff einer Übung steht vorher auf der Seite.
-4. `uebung` – 5 Übungen, leicht → schwer: erkennen → anwenden → neue Situation. Arten wechseln von Seite zu Seite.
-   Letzte Zeile: „Das kannst du jetzt“ und was als Nächstes kommt.
+4. `uebung` – 5 bis 6 Übungen, leicht → schwer: erkennen → anwenden → neue Situation. Arten wechseln von Seite zu
+   Seite. Höchstens eine Rechenaufgabe je Seite (Creator; Ausnahme `koenige`, die das Rechnen mit Jahren lehrt). Letzte
+   Zeile: „Das kannst du jetzt“ und was als Nächstes kommt; `volkstribunen` endet mit dem Rückblick auf Kapitel 1.
+
+Übungen je Seite (wie gebaut, dazu je eine Einstiegsaufgabe):
+- `das-brauchst-du`: single-choice (Gründer), true-false (Plebejer).
+- `koenige`: matching Wörter, ordering Jahre, single-choice Quelle (Livius), true-false Herkunft der Könige, number
+  753−509, number 40 v. bis 30 n. Chr.
+- `vertreibung`: matching Wörter, ordering Ablauf der Sage, multiple-choice Gründe, language-task gap, true-false
+  rēs pūblica, single-choice Bundesrepublik.
+- `senat-konsuln-volk`: matching Wörter, true-false Senator auf Lebenszeit, single-choice Kollege bremst,
+  multiple-choice wer abstimmen durfte, language-task write, single-choice SPQR.
+- `volkstribunen`: matching wer tat was, ordering 494, single-choice Deutung der Fabel, single-choice Veto-Fall,
+  number 494−287, language-task gap.
 
 Die Wiederholungsseite hat `einstieg` (Selbstcheck mit beiden „Ich kann“-Sätzen), `erinnerung` (je 2–3 Sätze) und
 höchstens 2 Übungen.
@@ -68,14 +82,21 @@ Fachliche Festlegungen:
 - Lucretia (Creator): „Ein Sohn des Königs tat der Römerin Lucretia schweres Unrecht an. Lucretia starb, und ihr Tod
   empörte die Römer.“ Als Sage gekennzeichnet. Keine Übung fragt nach dem Unrecht oder ihrem Tod; abfragbar ist nur die
   Folge (Empörung → Vertreibung des Königs).
-- Senat = Rat aus erfahrenen Männern, die auf Lebenszeit blieben; er beriet die Konsuln. Kein Parlament im heutigen
-  Sinn, er machte keine Gesetze. Keine Senatorenzahl.
+- Senat = Rat aus erfahrenen Männern („später meist frühere Beamte“), die auf Lebenszeit blieben; er beriet die
+  Konsuln. Kein Parlament im heutigen Sinn, er machte keine Gesetze. Keine Senatorenzahl. Auf `vertreibung` zuerst als
+  „Rat der älteren Männer, den Senat“.
 - Konsuln: zwei, gewählt für ein Jahr (Annuität), jeder konnte den anderen bremsen (Kollegialität); sie führten das
   Heer und leiteten den Senat. Die Rutenbündel (fascēs) trugen Diener (līctōrēs) vor ihnen her – Zeichen ihrer Macht.
 - Volksversammlung: nur männliche römische Bürger; wählte die Konsuln, stimmte über Gesetze und Krieg ab. Frauen,
-  Sklaven, Fremde nicht. Vergleich mit heute erlaubt, keine Gleichsetzung mit Demokratie.
-- Stände: Patrizier (alte Adelsfamilien) und Plebejer (alle anderen Bürger) – auf `volkstribunen` vor den Tribunen
-  eingeführt. Nicht alle Plebejer waren arm; Plebejer waren keine Sklaven.
+  Sklaven, Fremde nicht; abgestimmt in Gruppen, die Stimmen der Reichen zählten mehr. Vergleich mit heute erlaubt,
+  keine Gleichsetzung mit Demokratie. Valerius Publicola senkte die Rutenbündel „vor dem versammelten Volk“ (contiō,
+  keine Abstimmung).
+- Stände: Patrizier (alte Adelsfamilien) und Plebejer (alle anderen Bürger) – auf `das-brauchst-du` wiederholt, auf
+  `volkstribunen` vor den Tribunen aufgegriffen. Nicht alle Plebejer waren arm; Plebejer waren keine Sklaven.
+- Menenius Agrippa: „ein Senator und guter Redner, bei den Plebejern beliebt“ (nicht „Plebejer“: er war 503 Konsul).
+  Die Fabel steht als Erzählung in einem `note`-Kasten mit dem Satz, dass der Magen die Kraft verteilt; die Deutung
+  ist eine Übung (Creator). Die Tribunen wählte „später“ die Versammlung der Plebejer (seit 471).
+- Brutus: Neffe des Superbus (Livius 1,56); Valerius Publicola: Kollege von Brutus.
 - Ständekämpfe ca. 494–287 v. Chr.: 494 Auszug der Plebejer (Überlieferung), Volkstribunen; 287 Lex Hortensia:
   Beschlüsse der Versammlung der Plebejer gelten für alle. Volkstribun: nur Plebejer, unverletzlich, Veto („ich
   verbiete“) gegen Handlungen der Magistrate. Keine Tribunenzahl.
@@ -95,8 +116,10 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
   kursiv im Text: *cōnsul*).
 - Übungsfelder ohne Markdown (keine Sternchen). Schreibaufgaben verlangen keine Makrons
   (`form: { accents: ok, case: ok }`), Aufgabentext: „Längezeichen (ā, ē …) musst du nicht schreiben.“
-- „Zeitleiste“ (nicht Zeitstrahl), „Ausschnitt, vergrößert“, „Karte der römischen Herrschaft“,
-  „Verfassungsschaubild“, „Steckbrief“ – überall gleich.
+- „Zeitleiste“ (nicht Zeitstrahl), „Ausschnitt, vergrößert“, „Karte“ (Bildunterschrift nennt, was sie zeigt, Kap. 1:
+  „Rom und seine Nachbarn“), „Verfassungsschaubild“, „Steckbrief“ – überall gleich.
+- „überliefert“ für Daten und Personen, „Sage“ für Erzählungen; „überliefert“ auf `koenige` erklärt.
+- Aussprache: *vetō* „wät-toh“ (kurzes e); *superbus* su-PER-bus; *cōnsul* wie „Konsul“.
 - Jedes lateinische Wort hat in der ganzen App genau eine Bedeutung:
 
 | Latein | Bedeutung |
@@ -128,16 +151,20 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
   stehen. Beispiel `koenige-ordnen`.
 - Abstand rechnen (`koenigszeit-und-republik`): `number`, Jahre zwischen zwei Daten; `mistakes` für „addiert statt
   abgezogen“ (beide v. Chr.) bzw. „abgezogen statt addiert“ (über Christi Geburt). Beispiel `koenige-dauer`.
-- Sage oder Geschichte: `true-false` mit `hint` auf den Kasten „Merke“. Beispiel `koenige-belegt`.
+- Sage oder Geschichte: `single-choice` „Woher wissen wir …?“ mit Quelle Livius. Beispiel `koenige-quelle`.
 - Ablauf einer Überlieferung: `ordering` der Schritte (nie nach Lucretias Unrecht oder Tod fragen). Beispiel
   `vertreibung-ablauf`.
 - Begriffe: `matching` Latein → Deutsch (rechte Seite ≤ 35 Zeichen); `language-task` `write` oder `gap`,
   `languages: { source: de, target: la }`, `form: { accents: ok, case: ok }`, `mistakes` für nahe Verwechslungen.
-- Einrichtung → Aufgabe (`senat-und-magistrate`): `matching`.
+- Wer tat was (`senat-und-magistrate`): `matching` Person/Gruppe → Handlung, nicht das, was das Schaubild zeigt.
+  Beispiel `tribunen-wer`.
 - Fälle entscheiden (`senat-und-magistrate`): `single-choice` mit einem Fall, `info` mit Grund je Option.
-- Vergleich heute: `multiple-choice` mit `info` je Option; `true-false` „Der Senat war ein Parlament wie der
-  Bundestag.“
-- Rückmeldung: Jede falsche Option nennt in `info` den Grund. Ist eine falsche Option „auch richtig“, sagt `info` es
+- Vergleich heute: `single-choice` Bundesrepublik ↔ rēs pūblica (`vertreibung-heute`); `multiple-choice` wer
+  abstimmen durfte (`senat-abstimmen`).
+- Deutung einer Erzählung: `single-choice` mit Deutungen (`tribunen-fabel`).
+- Rückmeldung: Jede falsche Option nennt in `info` den Grund; Schreib- und Lückenaufgaben haben `mistakes` für die
+  typischen Fehler (deutsches Wort, verwandte Form, ein Wort statt zwei); Rechenaufgaben für Addieren statt
+  Subtrahieren, Ablesen am Bild (500 statt 509) und um eins verrechnet. Ist eine falsche Option „auch richtig“, sagt `info` es
   sofort. Zuordnung und Reihenfolge melden nur „n von m richtig“: die `explanation` erklärt jede Paarung kurz.
 - Die Laufzeit mischt Einzel- und Mehrfachauswahl nicht: richtige Option an wechselnden Positionen.
 - Übungsbeispiele sind andere als die Beispiele der Erklärung. Nur eindeutige Beispiele.
@@ -154,24 +181,30 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
   `#c0392b`, Volksversammlung blau `#4a7fb5`, Volkstribunen grün `#5a9e6f`.
 - Zeitleiste:
   - Daten in `daten/ereignisse.yaml` (außerhalb von `src/`, weil kein Block sie liest; je Faktum ein Datensatz: `id`, `jahr` – negativ = v. Chr., `bis` – Ende bei
-    Abschnitten, `titel`, `art` – `ereignis` oder `abschnitt`, `kapitel`, `sage` – true/false).
+    Abschnitten, `titel`, `art` – `ereignis` oder `abschnitt`, `kapitel`, `stand` – ab welchem Bild des Kapitels,
+    `sage` – true/false).
   - `node scripts/zeitleiste.ts` erzeugt `zeitleiste-gesamt-<k>.svg` (ganze Spanne 753 v. – 476 n. Chr.
     maßstäblich, Marke „Christi Geburt“, Kapitel 1…k farbig, Schild „Hier stehen wir“) und die Ausschnitte
-    `zeitleiste-k1-<n>.svg` (800–250 v. Chr., Titel „Ausschnitt, vergrößert“; n = Stand nach Seite n).
-  - Punkt = Ereignis, Band = Zeitabschnitt, gestrichelt = Sage oder unsichere Überlieferung.
+    `zeitleiste-k1-<n>.svg` (800–200 v. Chr., Titel „Ausschnitt, vergrößert“; `-1` Seite `koenige`, `-2`
+    `vertreibung`, `-3` `volkstribunen`).
+  - Schwarzer Punkt = Ereignis, weißer gestrichelter Punkt bzw. gestrichelter Rand = unsicher überliefert; die
+    Legende nennt alle vier Zeichen. Unten 50 px frei für das Lizenz-Badge.
 - `karte-1.svg` (Seite `koenige`): Italien schematisch (Küstenpolygone aus Längen-/Breitengraden, 55 px je Längengrad,
-  74 px je Breitengrad, Ausschnitt 7–18,6° O, 36,6–46° N), Tiber, Rom rot in Latium (orange gestrichelt); Nachbarn
+  74 px je Breitengrad, Ausschnitt 7–18,6° O, 36,6–46° N), Tiber, Rom rot am Rand von Latium (orange gestrichelt); Nachbarn
   Etrusker, Sabiner, Latiner; Namen im SVG mit weißem Rand. Kapitel 3 kopiert die Polygone für `karte-2…`.
-- `verfassung-1.svg` (Seite `senat-konsuln-volk`), `verfassung-2.svg` (Seite `volkstribunen`, + Volkstribunen mit
-  „Veto!“). Kapitel 2: `verfassung-3` (Ämterleiter), `verfassung-4` (Prinzipat).
+- `verfassung-1.svg` (Seite `senat-konsuln-volk`): Kästen mit runden Ecken – Konsuln rot oben (zwei Unterkästen
+  „Konsul“), Senat lila links mit Pfeil „berät“, Volksversammlung blau unten links mit Pfeil „wählt“, Text „stimmt über
+  Gesetze und Krieg ab“. `verfassung-2.svg` (Seite `volkstribunen`): + Volkstribunen grün rechts mit rotem Pfeil
+  „Veto!“, + Versammlung der Plebejer grün unten rechts mit Pfeil „wählt“. Kapitel 2: `verfassung-3` (Ämterleiter),
+  `verfassung-4` (Prinzipat), gleiche Positionen und Farben.
 - Kein Bild beantwortet eine Übung seiner Seite. Jede Form und Farbe erklärt der Text oder die Bildunterschrift. `alt`
   sagt, was zu sehen ist; `caption`, worauf man achtet.
 
 ## Sources
 
 - Lernlandkarte Latein: `map/latein.yaml` in lernapps/apps; `https://lernapps.net/apps/map/latein.json`.
-- Livius, Ab urbe condita 2,1; 2,7; 2,32 (lateinischer Text, thelatinlibrary.com/livy/liv.2.shtml), geprüft 30.11.2026.
-- de.wikipedia.org (30.11.2026): Ständekämpfe, Volkstribun, Lex Hortensia, Secessio plebis, Lucretia, Lucius Iunius
+- Livius, Ab urbe condita 1,19; 1,49; 1,56; 2,1; 2,7; 2,32 (lateinischer Text, thelatinlibrary.com/livy/liv.2.shtml), geprüft 30.11.2026.
+- de.wikipedia.org (30.11.2026): Numa Pompilius, Titus Livius, Ständekämpfe, Volkstribun, Lex Hortensia, Secessio plebis, Lucretia, Lucius Iunius
   Brutus, Publius Valerius Poplicola, Agrippa Menenius Lanatus, S.P.Q.R., Römischer Senat.
 - Makrons: en.wiktionary.org, Kopfzeile des Eintrags, geprüft für alle Wörter der Tabelle oben und die Namen Rōmulus,
   Tarquinius, Brūtus, Lūcius, Iūnius, Pūblius, Valerius, Pūblicola, Menēnius, Agrippa, Lucrētia (kurzes u),
