@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Volkstribunen
+description: "Wie die Plebejer um ihre Rechte kämpften: der Auszug, die Fabel vom Magen und die Volkstribunen mit ihrem Veto."
+competencies: [senat-und-magistrate]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Stände im Streit
+    blocks:
+      - type: text
+        text: |
+          In der Republik gab es zwei *Stände*, also Gruppen von Bürgern mit unterschiedlichen Rechten. Die
+          *Patrizier* waren alte Adelsfamilien, die *Plebejer* alle anderen Bürger. Am Anfang besetzten nach der
+          Überlieferung nur Patrizier die Ämter. Viele Plebejer waren arm oder hatten Schulden.
+
+          **Auf dieser Seite lernst du**, wie die Plebejer mehr Rechte bekamen und was ein Volkstribun tun konnte.
+      - type: table
+        caption: "Steckbrief: Menenius Agrippa"
+        rowHeaders: true
+        rows:
+          - [Name, Agrippa Menenius]
+          - [Wer?, ein guter Redner aus einer Familie der Plebejer]
+          - [Lebte, um 494 v. Chr. (überliefert)]
+          - [Bekannt für, die Fabel vom Magen und den Gliedern]
+          - [Sage oder Geschichte?, eher Sage]
+      - type: single-choice
+        id: tribunen-einstieg
+        text: Viele Menschen werden ungerecht behandelt, aber die Mächtigen hören nicht zu. Was hilft am ehesten?
+        options:
+          - text: Jeder bittet einzeln um Hilfe.
+            correct: false
+            info: Einzelne kann man leicht überhören.
+          - text: Alle hören gemeinsam auf mitzumachen.
+            correct: true
+            info: Dann merken die Mächtigen, dass sie die vielen brauchen.
+          - text: Nichts, Schwache können nichts tun.
+            correct: false
+            info: Viele zusammen sind nicht schwach.
+        explanation: So machten es nach der Überlieferung auch die Plebejer.
+
+  - type: section
+    id: erklaerung
+    title: Auszug, Fabel und Veto
+    blocks:
+      - type: text
+        text: |
+          Nach der Überlieferung zogen die Plebejer 494 v. Chr. gemeinsam aus Rom aus, auf einen Berg vor der Stadt.
+          Ohne sie fehlten Rom Soldaten und Arbeiter. Der Senat schickte Menenius Agrippa zu ihnen. Er erzählte nach
+          Livius diese Fabel:
+      - type: note
+        title: Die Fabel vom Magen und den Gliedern
+        blocks:
+          - type: text
+            text: |
+              Einst wurden die Glieder des Körpers wütend auf den Magen. „Wir arbeiten, und der Magen bekommt alles!“
+              Die Hände brachten kein Essen mehr zum Mund, der Mund nahm nichts, die Zähne kauten nicht. Da wurde der
+              ganze Körper schwach, auch die Glieder selbst.
+      - type: text
+        text: |
+          Die Plebejer kehrten zurück. Sie bekamen aber eigene Beamte, die *Volkstribunen*. Nur Plebejer konnten
+          Volkstribun werden. Die Versammlung der Plebejer wählte sie.
+
+          Ein Volkstribun schützte die Plebejer. Gegen das, was ein Beamter tat, auch ein Konsul, konnte er
+          *vetō* sagen: „ich verbiete“. Er war *unverletzlich*: Wer ihm etwas antat, wurde schwer bestraft.
+      - type: figure
+        image: images/verfassung-2.svg
+        alt: "Das Schaubild von Teil 1 mit Konsuln, Senat und Volksversammlung. Neu rechts ein grüner Kasten: Volkstribunen, nur Plebejer. Ein roter Pfeil Veto führt zu den Konsuln. Unten rechts ein grüner Kasten: Versammlung der Plebejer, ein Pfeil wählt führt zu den Volkstribunen."
+        caption: Das Verfassungsschaubild, Teil 2. Neu und grün sind die Volkstribunen und die Versammlung der Plebejer. Der rote Pfeil zeigt das Veto.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Der Streit zwischen den Ständen heißt *Ständekämpfe*. Nach und nach durften Plebejer alle Ämter bekleiden,
+          auch das Amt des Konsuls. 287 v. Chr. endeten die Ständekämpfe: Seitdem galten die Beschlüsse der
+          Versammlung der Plebejer für alle Römer.
+      - type: figure
+        image: images/zeitleiste-k1-3.svg
+        alt: "Ausschnitt der Zeitleiste von 800 bis 200 v. Chr. Gestrichelte Punkte bei 753, 509 und 494: Auszug der Plebejer. Ein schwarzer Punkt bei 287: Ende der Ständekämpfe. Bänder Königszeit (gestrichelt), Republik und darüber ein grünes Band Ständekämpfe von 494 bis 287."
+        caption: Die Zeitleiste von Kapitel 1 ist komplett. Neu ist das grüne Band der Ständekämpfe. Das Ende 287 ist ein schwarzer Punkt, weil es gut belegt ist.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Ein Volkstribun war kein Konsul. Er führte kein Heer, aber mit seinem Veto konnte er Beamte stoppen.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei *plēbs* ist das e lang, bei *tribūnus* das u. *Vetō* sprichst du „weh-toh“, denn v klingt wie w.
+      - type: vocabulary
+        caption: Die Volkstribunen
+        languages: { source: de, target: la }
+        entries:
+          - { target: patriciī, source: Patrizier (alter Adel), gender: m, note: Mehrzahl }
+          - { target: plēbs, source: "die Plebejer (alle Bürger, die keine Patrizier waren)", gender: f }
+          - { target: tribūnus plēbis, source: Volkstribun, gender: m }
+          - { target: vetō, source: ich verbiete }
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: tribunen-wer
+        text: Wer ist wer? Ordne zu.
+        pairs:
+          - { left: Patrizier, right: alte Adelsfamilien }
+          - { left: Plebejer, right: alle anderen Bürger }
+          - { left: Volkstribun, right: schützt die Plebejer }
+          - { left: Konsul, right: führt das Heer }
+        explanation: Patrizier waren alte Adelsfamilien, Plebejer alle anderen Bürger. Der Volkstribun schützte die Plebejer, der Konsul führte das Heer.
+      - type: ordering
+        id: tribunen-ablauf
+        text: Bringe die Ereignisse von 494 v. Chr. in die richtige Reihenfolge.
+        items:
+          - Die Plebejer ziehen aus Rom aus.
+          - Der Senat schickt Menenius Agrippa.
+          - Agrippa erzählt die Fabel vom Magen.
+          - Die Plebejer kehren zurück und bekommen Volkstribunen.
+        explanation: Erst der Auszug, dann schickt der Senat Agrippa. Nach seiner Fabel kehren die Plebejer zurück, mit eigenen Tribunen.
+      - type: single-choice
+        id: tribunen-fabel
+        text: Was wollte Menenius Agrippa mit der Fabel sagen?
+        options:
+          - text: Der Magen ist faul und soll endlich arbeiten.
+            correct: false
+            info: Am Ende zeigt die Fabel, dass auch der Magen eine Aufgabe hat.
+          - text: Die Glieder sollen den Magen bestrafen.
+            correct: false
+            info: Wer den Magen bestraft, schadet sich selbst. Das zeigt die Fabel.
+          - text: Alle Teile brauchen einander, so auch die beiden Stände.
+            correct: true
+            info: Der Körper steht für Rom. Patrizier und Plebejer brauchten einander.
+        explanation: Ohne Magen werden die Glieder schwach. So brauchte Rom Patrizier und Plebejer zugleich.
+      - type: single-choice
+        id: tribunen-veto
+        text: Ein Konsul will einen Plebejer verhaften lassen. Der Plebejer ruft einen Volkstribun. Was kann der Tribun tun?
+        options:
+          - text: Er sagt vetō und verbietet die Verhaftung.
+            correct: true
+            info: Mit seinem Veto konnte er die Handlung des Konsuls stoppen.
+          - text: Er setzt den Konsul ab.
+            correct: false
+            info: Absetzen konnte er den Konsul nicht. Er konnte nur verbieten.
+          - text: Er übernimmt das Heer des Konsuls.
+            correct: false
+            info: Ein Volkstribun führte kein Heer.
+        explanation: Das Veto war die stärkste Waffe der Volkstribunen.
+      - type: number
+        id: tribunen-dauer
+        text: Die Ständekämpfe dauerten von 494 v. Chr. bis 287 v. Chr. Wie viele Jahre waren das?
+        answer: 207
+        tolerance: 0
+        unit: Jahre
+        mistakes:
+          - answer: 781
+            message: Du hast addiert. Beide Jahre liegen vor Christi Geburt, also abziehen.
+          - answer: 213
+            message: Du hast wohl mit 500 statt 494 gerechnet. Nimm die Zahlen aus der Aufgabe.
+        hint: Rechne große Zahl minus kleine Zahl.
+        explanation: 494 − 287 = 207 Jahre.
+      - type: language-task
+        id: tribunen-luecken
+        languages: { source: de, target: la }
+        mode: gap
+        task: "Setze das lateinische Wort ein. Längezeichen (ā, ē …) musst du nicht schreiben."
+        form: { accents: ok, case: ok }
+        items:
+          - cue: ich verbiete
+            target: Der Tribun rief laut [vetō]!
+            mistakes:
+              - answer: vito
+                message: Fast. In der ersten Silbe steht ein e, also vetō.
+          - cue: Volkstribun
+            target: Ein Volkstribun hieß lateinisch [tribūnus plēbis].
+            mistakes:
+              - answer: tribunus plebs
+                message: Es heißt tribūnus plēbis, „Tribun der Plebejer“.
+          - cue: die Plebejer
+            target: Die Patrizier stritten mit der [plēbs].
+            mistakes:
+              - answer: patricii
+                message: patriciī sind die Patrizier. Gesucht sind die Plebejer.
+        explanation: "ich verbiete = vetō, Volkstribun = tribūnus plēbis, die Plebejer = plēbs."
+      - type: text
+        text: |
+          **Das kannst du jetzt:** Du erklärst die Aufgaben von Senat, Volksversammlung, Konsuln und Volkstribunen.
+
+          **Rückblick auf Kapitel 1:** Nach der Sage regierten in Rom sieben Könige. 509 v. Chr. vertrieben die Römer
+          nach der Überlieferung den letzten König. In der Republik bestimmten Konsuln, Senat und Volksversammlung.
+          Die Plebejer erkämpften sich Volkstribunen und mehr Rechte. Wie man in Rom Karriere machte und wie die
+          Republik endete, erzählt ein späteres Kapitel.
