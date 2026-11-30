@@ -18,8 +18,8 @@ blocks:
         caption: "Steckbrief: Menenius Agrippa"
         rowHeaders: true
         rows:
-          - [Name, Agrippa Menenius]
-          - [Wer?, ein guter Redner aus einer Familie der Plebejer]
+          - [Name, Menenius Agrippa]
+          - [Wer?, "ein Senator und guter Redner, bei den Plebejern beliebt"]
           - [Lebte, um 494 v. Chr. (überliefert)]
           - [Bekannt für, die Fabel vom Magen und den Gliedern]
           - [Sage oder Geschichte?, eher Sage]
@@ -45,7 +45,7 @@ blocks:
       - type: text
         text: |
           Nach der Überlieferung zogen die Plebejer 494 v. Chr. gemeinsam aus Rom aus, auf einen Berg vor der Stadt.
-          Ohne sie fehlten Rom Soldaten und Arbeiter. Der Senat schickte Menenius Agrippa zu ihnen. Er erzählte nach
+          Rom fehlten Soldaten. Der Senat schickte Menenius Agrippa zu ihnen. Er erzählte nach
           Livius diese Fabel:
       - type: note
         title: Die Fabel vom Magen und den Gliedern
@@ -54,11 +54,12 @@ blocks:
             text: |
               Einst wurden die Glieder des Körpers wütend auf den Magen. „Wir arbeiten, und der Magen bekommt alles!“
               Die Hände brachten kein Essen mehr zum Mund, der Mund nahm nichts, die Zähne kauten nicht. Da wurde der
-              ganze Körper schwach, auch die Glieder selbst.
+              ganze Körper schwach, auch die Glieder selbst. Denn der Magen verteilt die Kraft aus dem Essen an den
+              ganzen Körper.
       - type: text
         text: |
-          Die Plebejer kehrten zurück. Sie bekamen aber eigene Beamte, die *Volkstribunen*. Nur Plebejer konnten
-          Volkstribun werden. Die Versammlung der Plebejer wählte sie.
+          Die Plebejer kehrten zurück. Dafür bekamen sie eigene Beamte, die *Volkstribunen*. Nur Plebejer konnten
+          Volkstribun werden. Später wählte sie die Versammlung der Plebejer.
 
           Ein Volkstribun schützte die Plebejer. Gegen das, was ein Beamter tat, auch ein Konsul, konnte er
           *vetō* sagen: „ich verbiete“. Er war *unverletzlich*: Wer ihm etwas antat, wurde schwer bestraft.
@@ -76,7 +77,7 @@ blocks:
       - type: figure
         image: images/zeitleiste-k1-3.svg
         alt: "Ausschnitt der Zeitleiste von 800 bis 200 v. Chr. Gestrichelte Punkte bei 753, 509 und 494: Auszug der Plebejer. Ein schwarzer Punkt bei 287: Ende der Ständekämpfe. Bänder Königszeit (gestrichelt), Republik und darüber ein grünes Band Ständekämpfe von 494 bis 287."
-        caption: Die Zeitleiste von Kapitel 1 ist komplett. Neu ist das grüne Band der Ständekämpfe. Das Ende 287 ist ein schwarzer Punkt, weil es gut belegt ist.
+        caption: Die Zeitleiste von Kapitel 1 ist komplett. Neu ist das grüne Band der Ständekämpfe. Das Ende 287 ist ein schwarzer Punkt, weil es viel sicherer belegt ist. Der Anfang 494 ist nur überliefert.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -90,7 +91,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Bei *plēbs* ist das e lang, bei *tribūnus* das u. *Vetō* sprichst du „weh-toh“, denn v klingt wie w.
+        text: Bei *plēbs* ist das e lang, bei *tribūnus* das u. *Vetō* sprichst du „wät-toh“ mit kurzem e und langem o, denn v klingt wie w.
       - type: vocabulary
         caption: Die Volkstribunen
         languages: { source: de, target: la }
@@ -140,15 +141,15 @@ blocks:
         id: tribunen-veto
         text: Ein Konsul will einen Plebejer verhaften lassen. Der Plebejer ruft einen Volkstribun. Was kann der Tribun tun?
         options:
-          - text: Er sagt vetō und verbietet die Verhaftung.
+          - text: Er verbietet die Verhaftung mit seinem Veto.
             correct: true
             info: Mit seinem Veto konnte er die Handlung des Konsuls stoppen.
-          - text: Er setzt den Konsul ab.
+          - text: Er setzt den Konsul mit seinem Veto ab.
             correct: false
-            info: Absetzen konnte er den Konsul nicht. Er konnte nur verbieten.
-          - text: Er übernimmt das Heer des Konsuls.
+            info: Absetzen konnte er den Konsul nicht. Das Veto verbot nur eine Handlung.
+          - text: Er kann nichts tun, weil der Konsul mächtiger ist.
             correct: false
-            info: Ein Volkstribun führte kein Heer.
+            info: Gegen einen Volkstribun half dem Konsul seine Macht nicht. Der Tribun war unverletzlich.
         explanation: Das Veto war die stärkste Waffe der Volkstribunen.
       - type: number
         id: tribunen-dauer

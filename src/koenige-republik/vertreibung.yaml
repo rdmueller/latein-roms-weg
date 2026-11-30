@@ -44,7 +44,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          *Superbus* heißt „hochmütig“. Nach Livius fragte Tarquinius den Rat der älteren Männer nicht mehr. Über
+          *Superbus* heißt „hochmütig“. Nach Livius fragte Tarquinius den Rat der älteren Männer, den Senat, nicht mehr. Über
           Krieg und Frieden entschied er allein, und er ließ Gegner töten.
 
           Dann geschah nach der Sage dies: Ein Sohn des Königs tat der Römerin Lucretia schweres Unrecht an. Lucretia
@@ -53,7 +53,7 @@ blocks:
       - type: figure
         image: images/zeitleiste-k1-2.svg
         alt: "Ausschnitt der Zeitleiste von 800 bis 200 v. Chr. Gestrichelte Punkte bei 753: Gründung Roms und bei 509: Der letzte König wird vertrieben. Ein gelbes, gestricheltes Band Königszeit bis 509, danach ein blaues Band Republik mit Pfeil über den Rand hinaus."
-        caption: Die Zeitleiste wächst. Neu ist der Punkt bei 509 und das blaue Band der Republik. Der Pfeil zeigt, dass die Republik noch lange weiterging.
+        caption: Die Zeitleiste wächst. Neu ist der Punkt bei 509 und das blaue Band der Republik. Der Pfeil zeigt, dass die Republik noch lange weiterging. Ihr Anfang 509 ist nur überliefert.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
@@ -160,7 +160,7 @@ blocks:
           - text: Die Bürger müssen jedes Jahr schwören.
             correct: false
             info: Einen solchen Schwur gibt es nicht. Die Römer schworen nach der Sage einmal, keinen König zu dulden.
-          - text: Es gibt keinen König, der Staat ist Sache aller.
+          - text: Es gibt keinen König, der Staat ist Sache der Bürger.
             correct: true
             info: Das Wort Republik kommt von rēs pūblica, der Sache aller Bürger.
         explanation: Eine Republik hat keinen König. Wie viel die Bürger mitbestimmen, ist heute aber anders als in Rom.

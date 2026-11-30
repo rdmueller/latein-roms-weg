@@ -25,12 +25,12 @@ blocks:
       - type: text
         text: |
           **Die Gründungssage:** Der Trojaner Aeneas floh aus dem brennenden Troja nach Italien. Seine Nachfahren
-          Romulus und Remus wurden als Babys ausgesetzt, eine Wölfin rettete sie. Romulus gründete nach der Sage Rom.
+          Romulus und Remus wurden als Babys ausgesetzt, eine Wölfin säugte sie. Romulus gründete nach der Sage Rom.
           Die Römer sahen sich darum als Nachfahren eines Helden.
 
           **Die Stände:** In Rom gab es zwei Stände, also Gruppen von Bürgern mit unterschiedlichen Rechten. Die
-          *Patrizier* waren alte Adelsfamilien. Die *Plebejer* waren alle anderen Bürger. Ein reicher *Patron* half
-          seinem *Klienten*, der Klient war ihm dafür treu.
+          *Patrizier* waren alte Adelsfamilien. Die *Plebejer* waren alle anderen Bürger. Ein reicher Bürger, der *Patron*,
+          half seinem *Klienten*, der Klient war ihm dafür treu.
       - type: single-choice
         id: brauchst-gruender
         text: Wer gründete nach der Sage die Stadt Rom?
@@ -43,7 +43,7 @@ blocks:
             info: Nach der Sage gründete Romulus die Stadt und gab ihr seinen Namen.
           - text: Remus
             correct: false
-            info: Remus war der Zwillingsbruder von Romulus. Nach der Sage gründete er die Stadt nicht.
+            info: Remus war der Zwillingsbruder. Romulus gewann den Streit um die Gründung, die Stadt trägt seinen Namen.
         explanation: Nach der Sage gründete Romulus die Stadt Rom.
       - type: true-false
         id: brauchst-plebejer

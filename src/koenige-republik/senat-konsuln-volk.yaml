@@ -10,7 +10,7 @@ blocks:
       - type: text
         text: |
           Die Römer hatten geschworen: kein König mehr. Statt eines Königs führten nun zwei *Konsuln* Rom, die
-          höchsten gewählten Beamten. Vor ihnen her trugen Diener *Rutenbündel*, Stäbe mit einem Beil, als Zeichen
+          höchsten gewählten Beamten. Vor ihnen her trugen Diener *Rutenbündel*, Bündel aus Ruten mit einem Beil, als Zeichen
           ihrer Macht.
 
           **Auf dieser Seite lernst du**, welche Aufgaben die Konsuln, der Senat und die Volksversammlung hatten.
@@ -58,14 +58,14 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: |
-          Der *Senat* war ein Rat aus erfahrenen Männern, meist früheren Beamten. Sie blieben ihr Leben lang
+          Der *Senat* war ein Rat aus erfahrenen Männern, später meist früheren Beamten. Sie blieben ihr Leben lang
           Senatoren. Der Senat beriet die Konsuln. Gesetze beschloss er nicht, aber sein Rat hatte großes Gewicht. Ein Parlament wie
           der Bundestag war er also nicht.
 
           In der *Volksversammlung* stimmten die römischen Bürger ab. Sie wählten die Konsuln und entschieden über
           Gesetze und Krieg. Frauen, Sklaven und Fremde durften nicht mitstimmen.
 
-          Nach Livius ließ Valerius Publicola die Rutenbündel vor der Volksversammlung senken. So zeigte er: Das Volk
+          Nach Livius ließ Valerius Publicola die Rutenbündel vor dem versammelten Volk senken. So zeigte er: Das Volk
           steht über dem Konsul.
       - type: text
         text: |
@@ -77,7 +77,7 @@ blocks:
           - type: text
             text: |
               Zwei Konsuln für ein Jahr: So konnte keiner allein herrschen. Die Republik war keine Demokratie wie
-              heute, denn nur männliche Bürger stimmten ab.
+              heute: Nur männliche Bürger stimmten ab, und die Stimmen der Reichen zählten mehr.
 
   - type: section
     id: woerter
@@ -140,9 +140,9 @@ blocks:
           - text: Ein römischer Bürger aus einer Patrizierfamilie
             correct: true
             info: Patrizier waren römische Bürger und stimmten mit ab.
-          - text: Eine Römerin
+          - text: Ein Fremder, der in Rom wohnte
             correct: false
-            info: Frauen durften in Rom nicht abstimmen.
+            info: Wer kein römischer Bürger war, durfte nicht abstimmen.
           - text: Ein Sklave
             correct: false
             info: Sklaven waren keine Bürger und stimmten nicht ab.
