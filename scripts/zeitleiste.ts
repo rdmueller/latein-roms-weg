@@ -27,7 +27,7 @@ interface Kapitel {
 }
 
 const KAPITEL: Record<number, Kapitel> = {
-  1: { von: -753, bis: -287, ausschnitt: { von: -800, bis: -250, schritt: 100 }, staende: 3 },
+  1: { von: -753, bis: -287, ausschnitt: { von: -800, bis: -200, schritt: 100 }, staende: 3 },
 };
 
 const START = -753;
@@ -129,13 +129,13 @@ function gesamt(k: number): string {
     ...legende(352, [
       {
         zeichen: `<rect x="0" y="-8" width="40" height="22" fill="${KAPITEL_FARBE}" stroke="#8a4b12"/>`,
-        text: k === 1 ? "Kapitel 1" : `Kapitel 1 bis ${k}`,
+        text: k === 1 ? "Kapitel 1: 753 bis 287 v. Chr." : `Kapitel 1 bis ${k}`,
       },
       { zeichen: `<rect x="0" y="-8" width="40" height="22" fill="${GRAU}" stroke="#888"/>`, text: "spätere Kapitel" },
     ]),
   );
   const titel = `Die ganze Zeitleiste von ${jahrText(START)} bis ${jahrText(ENDE)}, maßstäblich. Ein Strich markiert Christi Geburt. Der Abschnitt ${k === 1 ? "von Kapitel 1" : `der Kapitel 1 bis ${k}`} ist orange, darüber steht „Hier stehen wir“. Der Rest ist grau.`;
-  return svg(420, titel, teile);
+  return svg(470, titel, teile);
 }
 
 /** Ausschnitt eines Kapitels, vergrößert, mit allen Einträgen bis Stand n. */
@@ -219,12 +219,16 @@ function ausschnitt(eintraege: Eintrag[], k: number, n: number): string {
     ...legende(yLegende, [
       { zeichen: `<circle cx="20" cy="2" r="9" fill="${TEXT}"/>`, text: "Punkt: ein Ereignis" },
       {
+        zeichen: `<circle cx="20" cy="2" r="9" fill="#ffffff" stroke="${TEXT}" stroke-width="3" stroke-dasharray="4 3"/>`,
+        text: "weißer Punkt: unsicher überliefert",
+      },
+      {
         zeichen: `<rect x="0" y="-8" width="40" height="22" fill="${FARBE.koenigszeit}" stroke="${TEXT}"/>`,
         text: "Band: ein Zeitabschnitt",
       },
       {
         zeichen: `<rect x="0" y="-8" width="40" height="22" fill="#ffffff" stroke="${TEXT}" stroke-width="2" stroke-dasharray="6 4"/>`,
-        text: "gestrichelt: nach der Sage",
+        text: "gestrichelter Rand: unsicher überliefert",
       },
     ]),
   );
@@ -236,7 +240,8 @@ function ausschnitt(eintraege: Eintrag[], k: number, n: number): string {
     ...ereignisse.map((e) => `Punkt ${jahrText(e.jahr)}: ${e.titel}${e.sage ? ", gestrichelt" : ""}`),
   ].join("; ");
   const titel = `Ausschnitt der Zeitleiste von ${jahrText(von)} bis ${jahrText(bis)}, vergrößert, Striche alle ${schritt} Jahre. ${liste}.`;
-  return svg(yLegende + 3 * 36 + 10, titel, teile);
+  // Unten bleibt Platz für das Lizenz-Badge der Seite.
+  return svg(yLegende + 4 * 36 + 50, titel, teile);
 }
 
 const eintraege = lesen();

@@ -42,8 +42,8 @@ Wortlaut aus der Karte, nicht umformulieren.
 
 Jede Inhaltsseite hat diese Abschnitte in dieser Reihenfolge (ids fest, Titel passend zur Seite):
 
-1. `einstieg` – Steckbrief der Person der Seite (`table`, 2 Spalten mit Zeilenköpfen: Name, Lebte, Bekannt für,
-   Quelle, Sage oder Geschichte?), ein Satz „**Auf dieser Seite lernst du** …“, dann eine leichte Einstiegsaufgabe aus
+1. `einstieg` – Steckbrief der Person der Seite (`table`, 2 Spalten mit Zeilenköpfen: Name, Wer?, Lebte, Bekannt für,
+   Sage oder Geschichte?), nach dem Einleitungstext, ein Satz „**Auf dieser Seite lernst du** …“, dann eine leichte Einstiegsaufgabe aus
    dem Leben heute oder aus der Zeitleiste, mit Begründung in der Rückmeldung.
 2. `erklaerung` – kurze Texte (höchstens 4 Textblöcke in Folge) mit dem wachsenden Bild (Zeitleiste, Karte,
    Verfassungsschaubild). Kasten „Merke“ vor den Übungen, wo Lernende sich oft irren.
@@ -211,3 +211,17 @@ Inhaltliche Grenzen: keine Prätoren, Zensoren, Diktatoren, kein cursus honorum 
 10. Ein Bild erklärt jede Form und Farbe im Text oder in der Bildunterschrift.
 11. Zuordnung und Reihenfolge melden nur „n von m richtig“: die `explanation` erklärt jede Paarung.
 12. Ein wachsendes Bild zeigt nichts vor seiner Zeit.
+
+Aus den Prüfungen der Musterseite `koenige`:
+
+13. Jede Markierung im Bild steht in der Legende (auch der weiße, gestrichelte Punkt).
+14. Unten in jedem SVG mindestens 50 px frei, sonst verdeckt das Lizenz-Badge bei 360 px die Legende.
+15. „Sage“ für Erzählungen, „überliefert“ für Daten; „überliefert“ beim ersten Vorkommen erklären („weitererzählt und
+    viel später aufgeschrieben“). 753 v. Chr. ist eine spätere Berechnung, nicht Sage.
+16. Rechnen über Christi Geburt: feste Zeitpunkte („vom Anfang des Jahres … bis zum Anfang …“), kein Lebensalter;
+    ein durchgerechnetes Beispiel (3 v. Chr. bis 3 n. Chr. = 5 Jahre) steht vorher in der Erklärung.
+17. Den Merke-Kasten nicht wörtlich als Richtig/Falsch abfragen.
+18. Rechenaufgaben bekommen eine Rückmeldung für den Ablesefehler am Bild (z. B. 500 statt 509).
+19. Bildunterschrift nennt nur, was das Bild zeigt („Rom und seine Nachbarn“, nicht „Karte der römischen Herrschaft“,
+    solange keine Herrschaft eingezeichnet ist).
+20. Die Zählung nach Christi Geburt ist nachantik: Das sagt die Seite, wo *ante Chrīstum nātum* vorkommt.
