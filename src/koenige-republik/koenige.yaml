@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach der Sage gründete Romulus 753 v. Chr. die Stadt Rom. Danach regierten Könige. Ein *König* herrscht
+          Nach der Sage gründete Romulus 753 v. Chr. (vor Christi Geburt) die Stadt Rom. Danach regierten Könige. Ein *König* herrscht
           allein, meist bis zu seinem Tod. *Überliefert* heißt: weitererzählt und viel später aufgeschrieben.
 
           **Auf dieser Seite lernst du**, Jahre vor Christi Geburt zu ordnen und zu erzählen, wie Rom nach der Sage
@@ -45,11 +45,11 @@ blocks:
       - type: text
         text: |
           *v. Chr.* heißt „vor Christi Geburt“, *n. Chr.* „nach Christi Geburt“. Die ganze Zeitleiste reicht bis
-          476 n. Chr. Sie ist maßstäblich: Gleich lange Strecken bedeuten gleich viele Jahre.
+          476 n. Chr., dem Ende des Römischen Reiches im Westen. Sie ist maßstäblich: Gleich lange Strecken bedeuten gleich viele Jahre.
       - type: figure
         image: images/zeitleiste-gesamt-1.svg
         alt: Ein langer Balken von 753 v. Chr. bis 476 n. Chr. Ein senkrechter Strich markiert Christi Geburt. Das erste Stück links ist orange, darüber steht „Hier stehen wir“. Der Rest ist grau.
-        caption: Orange ist Kapitel 1 von 753 bis 287 v. Chr., dort stehen wir. Grau sind die späteren Kapitel.
+        caption: "Orange ist Kapitel 1, „Von den Königen zur Republik“. Dort stehen wir. Grau sind die späteren Kapitel."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
@@ -80,7 +80,7 @@ blocks:
           Livius schrieb fast 500 Jahre nach dem letzten König. Die Königszeit endete 509 v. Chr. (überliefert).
 
           Rom lag am Tiber, am Rand von Latium, dem Land der Latiner. Numa war ein Sabiner, die beiden Tarquinier
-          stammten von den Etruskern (überliefert).
+          stammten von den Etruskern, zwei Nachbarvölkern Roms (überliefert).
       - type: figure
         image: images/karte-1.svg
         alt: Schematische Karte von Italien. Rom ist ein roter Punkt am Fluss Tiber, am Rand der Landschaft Latium. Nördlich des Tiber wohnen die Etrusker, nordöstlich von Rom die Sabiner, südöstlich die Latiner. Das Meer ist blau.

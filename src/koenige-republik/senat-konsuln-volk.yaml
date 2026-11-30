@@ -9,20 +9,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Römer hatten geschworen: kein König mehr. Statt eines Königs führten nun zwei *Konsuln* Rom, die
-          höchsten gewählten Beamten. Vor ihnen her trugen Diener *Rutenbündel*, Bündel aus Ruten mit einem Beil, als Zeichen
-          ihrer Macht.
+          Die Römer hatten geschworen: kein König mehr. Aber wer sollte Rom nun führen?
 
           **Auf dieser Seite lernst du**, welche Aufgaben die Konsuln, der Senat und die Volksversammlung hatten.
-      - type: table
-        caption: "Steckbrief: Publius Valerius Publicola"
-        rowHeaders: true
-        rows:
-          - [Name, Publius Valerius Publicola]
-          - [Wer?, einer der ersten Konsuln]
-          - [Lebte, um 509 v. Chr. (überliefert)]
-          - [Bekannt für, ließ die Rutenbündel vor dem Volk senken]
-          - [Sage oder Geschichte?, eher Sage]
       - type: single-choice
         id: senat-einstieg
         text: Eure Klasse wählt eine Klassensprecherin. Wie verhindert ihr am besten, dass sie zu mächtig wird?
@@ -44,6 +33,19 @@ blocks:
     blocks:
       - type: text
         text: |
+          Statt eines Königs führten nun zwei *Konsuln* Rom, die höchsten gewählten Beamten. Vor ihnen her trugen
+          Diener *Rutenbündel*, Bündel aus Ruten mit einem Beil, als Zeichen ihrer Macht.
+      - type: table
+        caption: "Steckbrief: Publius Valerius Publicola"
+        rowHeaders: true
+        rows:
+          - [Name, Publius Valerius Publicola]
+          - [Wer?, "einer der ersten Konsuln, Kollege von Brutus"]
+          - [Lebte, um 509 v. Chr. (überliefert)]
+          - [Bekannt für, ließ die Rutenbündel vor dem Volk senken]
+          - [Sage oder Geschichte?, eher Sage]
+      - type: text
+        text: |
           Zwei Regeln sollten verhindern, dass wieder einer allein herrscht:
 
           - **Ein Jahr:** Nach einem Jahr wurden neue Konsuln gewählt.
@@ -63,7 +65,8 @@ blocks:
           der Bundestag war er also nicht.
 
           In der *Volksversammlung* stimmten die römischen Bürger ab. Sie wählten die Konsuln und entschieden über
-          Gesetze und Krieg. Frauen, Sklaven und Fremde durften nicht mitstimmen.
+          Gesetze und Krieg. Frauen, Sklaven und Fremde durften nicht mitstimmen. Abgestimmt wurde in Gruppen, und die
+          Stimmen der Reichen zählten mehr.
 
           Nach Livius ließ Valerius Publicola die Rutenbündel vor dem versammelten Volk senken. So zeigte er: Das Volk
           steht über dem Konsul.

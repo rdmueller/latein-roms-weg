@@ -129,7 +129,7 @@ function gesamt(k: number): string {
     ...legende(352, [
       {
         zeichen: `<rect x="0" y="-8" width="40" height="22" fill="${KAPITEL_FARBE}" stroke="#8a4b12"/>`,
-        text: k === 1 ? "Kapitel 1: 753 bis 287 v. Chr." : `Kapitel 1 bis ${k}`,
+        text: k === 1 ? "Kapitel 1" : `Kapitel 1 bis ${k}`,
       },
       { zeichen: `<rect x="0" y="-8" width="40" height="22" fill="${GRAU}" stroke="#888"/>`, text: "spätere Kapitel" },
     ]),

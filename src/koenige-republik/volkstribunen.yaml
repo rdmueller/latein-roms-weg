@@ -9,9 +9,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          In der Republik gab es zwei *Stände*, also Gruppen von Bürgern mit unterschiedlichen Rechten. Die
-          *Patrizier* waren alte Adelsfamilien, die *Plebejer* alle anderen Bürger. Am Anfang besetzten nach der
-          Überlieferung nur Patrizier die Ämter. Viele Plebejer waren arm oder hatten Schulden.
+          Durften alle Bürger gleich viel mitbestimmen? Erinnere dich an die zwei *Stände*, die Patrizier und die
+          Plebejer. Am Anfang besetzten nach der Überlieferung nur Patrizier die Ämter. Viele Plebejer waren arm oder
+          hatten Schulden.
 
           **Auf dieser Seite lernst du**, wie die Plebejer mehr Rechte bekamen und was ein Volkstribun tun konnte.
       - type: table
@@ -66,7 +66,7 @@ blocks:
       - type: figure
         image: images/verfassung-2.svg
         alt: "Das Schaubild von Teil 1 mit Konsuln, Senat und Volksversammlung. Neu rechts ein grüner Kasten: Volkstribunen, nur Plebejer. Ein roter Pfeil Veto führt zu den Konsuln. Unten rechts ein grüner Kasten: Versammlung der Plebejer, ein Pfeil wählt führt zu den Volkstribunen."
-        caption: Das Verfassungsschaubild, Teil 2. Neu und grün sind die Volkstribunen und die Versammlung der Plebejer. Der rote Pfeil zeigt das Veto.
+        caption: Das Verfassungsschaubild, Teil 2. Neu und grün sind die Volkstribunen und die Versammlung der Plebejer. Der rote Pfeil zeigt das Veto, hier gegen die Konsuln.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text
@@ -109,11 +109,11 @@ blocks:
         id: tribunen-wer
         text: Wer ist wer? Ordne zu.
         pairs:
-          - { left: Patrizier, right: alte Adelsfamilien }
-          - { left: Plebejer, right: alle anderen Bürger }
+          - { left: Patrizier, right: besetzen zuerst die Ämter }
+          - { left: Plebejer, right: ziehen aus Rom aus }
+          - { left: Menenius Agrippa, right: erzählt eine Fabel }
           - { left: Volkstribun, right: schützt die Plebejer }
-          - { left: Konsul, right: führt das Heer }
-        explanation: Patrizier waren alte Adelsfamilien, Plebejer alle anderen Bürger. Der Volkstribun schützte die Plebejer, der Konsul führte das Heer.
+        explanation: Zuerst besetzten Patrizier die Ämter. Die Plebejer zogen aus, Menenius Agrippa erzählte die Fabel, und der Volkstribun schützte danach die Plebejer.
       - type: ordering
         id: tribunen-ablauf
         text: Bringe die Ereignisse von 494 v. Chr. in die richtige Reihenfolge.
@@ -162,6 +162,8 @@ blocks:
             message: Du hast addiert. Beide Jahre liegen vor Christi Geburt, also abziehen.
           - answer: 213
             message: Du hast wohl mit 500 statt 494 gerechnet. Nimm die Zahlen aus der Aufgabe.
+          - answer: 208
+            message: Fast, um eins verrechnet. Rechne 494 minus 287 noch einmal genau.
         hint: Rechne große Zahl minus kleine Zahl.
         explanation: 494 − 287 = 207 Jahre.
       - type: language-task
@@ -181,15 +183,19 @@ blocks:
             mistakes:
               - answer: tribunus plebs
                 message: Es heißt tribūnus plēbis, „Tribun der Plebejer“.
+              - answer: tribun
+                message: Das ist deutsch. Lateinisch sind es zwei Wörter, tribūnus plēbis.
           - cue: die Plebejer
             target: Die Patrizier stritten mit der [plēbs].
             mistakes:
               - answer: patricii
                 message: patriciī sind die Patrizier. Gesucht sind die Plebejer.
+              - answer: plebejer
+                message: Das ist das deutsche Wort. Lateinisch heißt es plēbs.
         explanation: "ich verbiete = vetō, Volkstribun = tribūnus plēbis, die Plebejer = plēbs."
       - type: text
         text: |
-          **Das kannst du jetzt:** Du erklärst die Aufgaben von Senat, Volksversammlung, Konsuln und Volkstribunen.
+          **Das kannst du jetzt:** Du erzählst, wie die Plebejer Volkstribunen erkämpften, und erklärst das Veto.
 
           **Rückblick auf Kapitel 1:** Nach der Sage regierten in Rom sieben Könige. 509 v. Chr. vertrieben die Römer
           nach der Überlieferung den letzten König. In der Republik bestimmten Konsuln, Senat und Volksversammlung.
